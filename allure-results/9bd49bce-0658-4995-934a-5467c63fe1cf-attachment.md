@@ -1,0 +1,175 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e6]:
+    - generic [ref=e8]:
+      - img [ref=e9]
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - link "Dashboard" [ref=e12] [cursor=pointer]:
+            - /url: /home
+            - generic [ref=e13] [cursor=pointer]:
+              - img [ref=e14] [cursor=pointer]
+              - paragraph [ref=e15] [cursor=pointer]: Dashboard
+          - link "Visits" [ref=e16] [cursor=pointer]:
+            - /url: /visits
+            - generic [ref=e17] [cursor=pointer]:
+              - img [ref=e18] [cursor=pointer]
+              - paragraph [ref=e19] [cursor=pointer]: Visits
+          - link "Messages" [ref=e20] [cursor=pointer]:
+            - /url: /messages
+            - generic [ref=e21] [cursor=pointer]:
+              - img [ref=e22] [cursor=pointer]
+              - paragraph [ref=e23] [cursor=pointer]: Messages
+          - link "Patients" [ref=e24] [cursor=pointer]:
+            - /url: /patients
+            - generic [ref=e25] [cursor=pointer]:
+              - img [ref=e26] [cursor=pointer]
+              - paragraph [ref=e27] [cursor=pointer]: Patients
+          - link "IPD Patients" [ref=e28] [cursor=pointer]:
+            - /url: /ipdpatients
+            - generic [ref=e29] [cursor=pointer]:
+              - img [ref=e30] [cursor=pointer]
+              - paragraph [ref=e31] [cursor=pointer]: IPD Patients
+          - link "Orders" [ref=e32] [cursor=pointer]:
+            - /url: /prescriptions
+            - generic [ref=e33] [cursor=pointer]:
+              - img [ref=e34] [cursor=pointer]
+              - paragraph [ref=e35] [cursor=pointer]: Orders
+          - link "Medicines" [ref=e36] [cursor=pointer]:
+            - /url: /medicines
+            - generic [ref=e37] [cursor=pointer]:
+              - img [ref=e38] [cursor=pointer]
+              - paragraph [ref=e39] [cursor=pointer]: Medicines
+          - link "Reports" [ref=e40] [cursor=pointer]:
+            - /url: /reports
+            - generic [ref=e41] [cursor=pointer]:
+              - img [ref=e42] [cursor=pointer]
+              - paragraph [ref=e43] [cursor=pointer]: Reports
+          - link "Notifications" [ref=e44] [cursor=pointer]:
+            - /url: /notifications
+            - generic [ref=e45] [cursor=pointer]:
+              - img [ref=e46] [cursor=pointer]
+              - paragraph [ref=e47] [cursor=pointer]: Notifications
+          - generic [ref=e48] [cursor=pointer]:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - paragraph: Apps
+        - generic [ref=e50] [cursor=pointer]:
+          - generic:
+            - generic:
+              - link:
+                - /url: /doctorprofile
+                - generic:
+                  - img
+    - generic [ref=e51]:
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - img [ref=e56]
+          - generic [ref=e57]:
+            - paragraph [ref=e58]: Good morning, Leo Messi
+            - paragraph [ref=e59]:
+              - text: You have
+              - strong [ref=e60]: 0 visits
+              - text: scheduled today.
+          - generic [ref=e62]:
+            - button "Aira - Chat" [ref=e66] [cursor=pointer]:
+              - img [ref=e67] [cursor=pointer]
+              - paragraph [ref=e69] [cursor=pointer]: Aira - Chat
+            - generic [ref=e70]:
+              - img [ref=e71]
+              - paragraph [ref=e72]: Super User
+          - generic [ref=e73] [cursor=pointer]:
+            - img [ref=e74] [cursor=pointer]
+            - paragraph [ref=e75] [cursor=pointer]: My website
+          - button [ref=e76] [cursor=pointer]:
+            - checkbox [ref=e78]
+        - separator [ref=e81]
+      - generic [ref=e82]:
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - link "total revenue $0.00 100% compared to last month" [ref=e86] [cursor=pointer]:
+              - /url: /totalrevenue
+              - generic [ref=e87] [cursor=pointer]:
+                - paragraph [ref=e89] [cursor=pointer]: total revenue
+                - generic [ref=e90] [cursor=pointer]:
+                  - paragraph [ref=e91] [cursor=pointer]: $0.00
+                  - generic [ref=e92] [cursor=pointer]:
+                    - paragraph [ref=e93] [cursor=pointer]: 100%
+                    - paragraph [ref=e94] [cursor=pointer]: compared to last month
+            - generic:
+              - paragraph
+          - generic [ref=e95]:
+            - link "Total visit hours 0 hrs 100% compared to last month" [ref=e96] [cursor=pointer]:
+              - /url: /totalrevenue
+              - generic [ref=e97] [cursor=pointer]:
+                - paragraph [ref=e99] [cursor=pointer]: Total visit hours
+                - generic [ref=e100] [cursor=pointer]:
+                  - paragraph [ref=e101] [cursor=pointer]: 0 hrs
+                  - generic [ref=e102] [cursor=pointer]:
+                    - paragraph [ref=e103] [cursor=pointer]: 100%
+                    - paragraph [ref=e104] [cursor=pointer]: compared to last month
+            - generic:
+              - paragraph
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - paragraph [ref=e108]: Total visits
+              - generic [ref=e109]:
+                - paragraph [ref=e110]: "0"
+                - generic [ref=e111]:
+                  - paragraph [ref=e112]: 100%
+                  - paragraph [ref=e113]: compared to last month
+            - generic:
+              - paragraph
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - table [ref=e117]:
+              - rowgroup [ref=e118]:
+                - row "Patient Latest Visit Repeat Rate Total Revenue Total Visits Actions" [ref=e119]:
+                  - cell "Patient" [ref=e120]
+                  - cell "Latest Visit" [ref=e121]
+                  - cell "Repeat Rate" [ref=e122]
+                  - cell "Total Revenue" [ref=e123]
+                  - cell "Total Visits" [ref=e124]
+                  - cell "Actions" [ref=e125]
+              - rowgroup [ref=e126]:
+                - row "No data available..." [ref=e127]:
+                  - cell "No data available..." [ref=e128]
+            - generic [ref=e130]:
+              - generic [ref=e131]:
+                - paragraph [ref=e132]: Boost your visibility
+                - paragraph [ref=e133]:
+                  - text: Share Your Expertise, Expand Your Reach,
+                  - text: and Attract More Patients.
+              - button "Share badge" [ref=e135] [cursor=pointer]:
+                - paragraph [ref=e136] [cursor=pointer]: Share badge
+            - generic [ref=e137]:
+              - paragraph [ref=e138]: A PRODUCT OF
+              - img [ref=e139]
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - heading "Quick Links" [level=2] [ref=e142]
+              - generic [ref=e143]:
+                - link "Networked Care" [ref=e145] [cursor=pointer]:
+                  - /url: /branches
+                  - text: Networked Care
+                - link "New visit" [ref=e148] [cursor=pointer]:
+                  - /url: "#"
+                  - text: New visit
+                - link "Discharge Summary Notes" [ref=e151] [cursor=pointer]:
+                  - /url: /dischargesummary
+                  - text: Discharge Summary Notes
+            - generic [ref=e153]:
+              - heading "Activity" [level=2] [ref=e154]
+              - paragraph [ref=e158]: No records.
+  - generic [ref=e159]:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

@@ -1,0 +1,552 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic: _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e8]:
+        - link "GLOBAL ZIGZAG GLOBAL ZIGZAG" [ref=e11] [cursor=pointer]:
+          - /url: /
+          - img "GLOBAL ZIGZAG" [ref=e13] [cursor=pointer]
+          - text: GLOBAL ZIGZAG
+        - generic [ref=e14]:
+          - link [ref=e15] [cursor=pointer]:
+            - /url: /account
+            - img [ref=e17] [cursor=pointer]
+          - link "Bag (0)" [ref=e21] [cursor=pointer]:
+            - /url: /cart
+            - img [ref=e23] [cursor=pointer]
+            - generic [ref=e26] [cursor=pointer]: Bag (0)
+      - generic [ref=e29]:
+        - navigation [ref=e31]:
+          - generic [ref=e32]:
+            - link "Clothing" [ref=e34] [cursor=pointer]:
+              - /url: /collections/clothing
+              - generic [ref=e35] [cursor=pointer]: Clothing
+              - img [ref=e37] [cursor=pointer]
+            - link "Dresses" [ref=e41] [cursor=pointer]:
+              - /url: /collections/dresses
+              - generic [ref=e42] [cursor=pointer]: Dresses
+            - link "Party Shop" [ref=e44] [cursor=pointer]:
+              - /url: /collections/party-wear-1
+              - generic [ref=e46] [cursor=pointer]: Party Shop
+            - link "Collections" [ref=e48] [cursor=pointer]:
+              - /url: /collections
+              - generic [ref=e49] [cursor=pointer]: Collections
+              - img [ref=e51] [cursor=pointer]
+            - link "New Arrivals" [ref=e55] [cursor=pointer]:
+              - /url: /collections/new-arrivals-1
+              - generic [ref=e56] [cursor=pointer]: New Arrivals
+            - link "SALE" [ref=e58] [cursor=pointer]:
+              - /url: /collections/offers
+              - generic [ref=e60] [cursor=pointer]: SALE
+            - link "Shop By Size" [ref=e62] [cursor=pointer]:
+              - /url: /collections/clothing
+              - generic [ref=e63] [cursor=pointer]: Shop By Size
+              - img [ref=e65] [cursor=pointer]
+            - link "Gift Cards" [ref=e69] [cursor=pointer]:
+              - /url: /collections/gift-cards
+              - generic [ref=e70] [cursor=pointer]: Gift Cards
+            - link "Hot Sellers" [ref=e72] [cursor=pointer]:
+              - /url: /collections/hot-sellers
+              - generic [ref=e73] [cursor=pointer]: Hot Sellers
+        - link "SEARCH" [ref=e74] [cursor=pointer]:
+          - /url: /search
+          - generic [ref=e75] [cursor=pointer]: SEARCH
+          - img [ref=e77] [cursor=pointer]
+  - main [ref=e80]:
+    - generic [ref=e83]:
+      - list [ref=e87]:
+        - listitem [ref=e88]:
+          - link "Home" [ref=e89] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e90]:
+          - text: /
+          - generic [ref=e91]: Dresses
+      - generic [ref=e94]:
+        - complementary [ref=e98]:
+          - generic [ref=e99]:
+            - heading "COLLECTION" [level=5] [ref=e102] [cursor=pointer]:
+              - generic [ref=e103] [cursor=pointer]: COLLECTION
+              - img [ref=e105] [cursor=pointer]
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - heading "AVAILABILITY" [level=5] [ref=e113] [cursor=pointer]:
+                  - generic [ref=e114] [cursor=pointer]: AVAILABILITY
+                  - img [ref=e116] [cursor=pointer]
+                - generic [ref=e123]:
+                  - generic [ref=e127] [cursor=pointer]: In stock
+                  - generic [ref=e131] [cursor=pointer]: Out of stock
+              - generic [ref=e132]:
+                - heading "STYLE SIZE" [level=5] [ref=e134] [cursor=pointer]:
+                  - generic [ref=e135] [cursor=pointer]: STYLE SIZE
+                  - img [ref=e137] [cursor=pointer]
+                - generic [ref=e143]:
+                  - generic [ref=e144]:
+                    - generic [ref=e147] [cursor=pointer]: XS
+                    - generic [ref=e150] [cursor=pointer]: S
+                    - generic [ref=e153] [cursor=pointer]: M
+                  - generic [ref=e154]:
+                    - generic [ref=e157] [cursor=pointer]: L
+                    - generic [ref=e160] [cursor=pointer]: XL
+                    - generic [ref=e163] [cursor=pointer]: XXL
+              - generic [ref=e164]:
+                - heading "COLOR" [level=5] [ref=e166] [cursor=pointer]:
+                  - generic [ref=e167] [cursor=pointer]: COLOR
+                  - img [ref=e169] [cursor=pointer]
+                - generic [ref=e175]:
+                  - generic [ref=e176]:
+                    - generic [ref=e179] [cursor=pointer]: Red
+                    - generic [ref=e182] [cursor=pointer]: Pink
+                    - generic [ref=e185] [cursor=pointer]: Purple
+                    - generic [ref=e188] [cursor=pointer]: Blue
+                    - generic [ref=e191] [cursor=pointer]: Green
+                    - generic [ref=e194] [cursor=pointer]: Yellow
+                  - generic [ref=e195]:
+                    - generic [ref=e198] [cursor=pointer]: Orange
+                    - generic [ref=e201] [cursor=pointer]: Black
+                    - generic [ref=e204] [cursor=pointer]: Grey
+                    - generic [ref=e207] [cursor=pointer]: White
+                    - generic [ref=e210] [cursor=pointer]: Beige
+              - generic [ref=e211]:
+                - heading "PRICE" [level=5] [ref=e213] [cursor=pointer]:
+                  - generic [ref=e214] [cursor=pointer]: PRICE
+                  - img [ref=e216] [cursor=pointer]
+                - generic [ref=e225]:
+                  - generic [ref=e230]: USD 0
+                  - generic [ref=e231]: USD 61
+              - generic [ref=e235]:
+                - heading "PRODUCT TYPE" [level=5] [ref=e237] [cursor=pointer]:
+                  - generic [ref=e238] [cursor=pointer]: PRODUCT TYPE
+                  - img [ref=e240] [cursor=pointer]
+                - generic [ref=e247]:
+                  - generic [ref=e250] [cursor=pointer]: Dress
+                  - generic [ref=e253] [cursor=pointer]: Skirt
+                  - generic [ref=e256] [cursor=pointer]: Top
+        - generic [ref=e257]:
+          - heading "Dresses" [level=1] [ref=e263]
+          - generic [ref=e264]:
+            - generic [ref=e266]:
+              - generic [ref=e276]:
+                - generic [ref=e277]: "Sort:"
+                - combobox "Sort:" [ref=e278] [cursor=pointer]:
+                  - option "Featured" [selected]
+                  - option "Best selling"
+                  - option "Alphabetically, A-Z"
+                  - option "Alphabetically, Z-A"
+                  - option "Price, low to high"
+                  - option "Price, high to low"
+                  - option "Date, old to new"
+                  - option "Date, new to old"
+                - generic:
+                  - img
+              - status [ref=e282]:
+                - paragraph [ref=e283]: Showing 85 products
+              - generic [ref=e286]:
+                - img [ref=e290] [cursor=pointer]
+                - img [ref=e296] [cursor=pointer]
+                - img [ref=e303] [cursor=pointer]
+                - img [ref=e311] [cursor=pointer]
+            - generic [ref=e317]:
+              - generic [ref=e318]:
+                - generic [ref=e322]:
+                  - generic [ref=e323]:
+                    - link "White Satin Dress" [ref=e324] [cursor=pointer]:
+                      - /url: /collections/dresses/products/white-satin-dress
+                      - img "White Satin Dress" [ref=e326] [cursor=pointer]
+                    - generic [ref=e327]:
+                      - link [ref=e328] [cursor=pointer]:
+                        - /url: /collections/dresses/products/white-satin-dress
+                      - generic [ref=e330]: In stock
+                      - link [ref=e332] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e334] [cursor=pointer]
+                    - generic [ref=e337]:
+                      - link [ref=e338] [cursor=pointer]:
+                        - /url: /collections/dresses/products/white-satin-dress
+                      - generic [ref=e340]:
+                        - img [ref=e343] [cursor=pointer]
+                        - img [ref=e348] [cursor=pointer]
+                  - generic [ref=e351]:
+                    - heading "White Satin Dress" [level=4] [ref=e353]:
+                      - link "White Satin Dress" [ref=e354] [cursor=pointer]:
+                        - /url: /collections/dresses/products/white-satin-dress
+                    - generic [ref=e357]: USD 31.00
+                    - generic [ref=e362]:
+                      - generic [ref=e363] [cursor=pointer]: XS
+                      - generic [ref=e364] [cursor=pointer]: M
+                      - generic [ref=e365] [cursor=pointer]: L
+                - generic [ref=e369]:
+                  - generic [ref=e370]:
+                    - link "Vneck Sequin Bodycon Dress" [ref=e371] [cursor=pointer]:
+                      - /url: https://int.zigzag.lk/products/vneck-sequin-bodycon-dress?variant=45991524172014
+                      - img "Vneck Sequin Bodycon Dress" [ref=e373] [cursor=pointer]
+                    - generic [ref=e374]:
+                      - link [ref=e375] [cursor=pointer]:
+                        - /url: https://int.zigzag.lk/products/vneck-sequin-bodycon-dress?variant=45991524172014
+                      - generic [ref=e377]: In stock
+                      - link [ref=e379] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e381] [cursor=pointer]
+                    - generic [ref=e384]:
+                      - link [ref=e385] [cursor=pointer]:
+                        - /url: https://int.zigzag.lk/products/vneck-sequin-bodycon-dress?variant=45991524172014
+                      - generic [ref=e387]:
+                        - img [ref=e390] [cursor=pointer]
+                        - img [ref=e395] [cursor=pointer]
+                  - generic [ref=e398]:
+                    - heading "Vneck Sequin Bodycon Dress" [level=4] [ref=e400]:
+                      - link "Vneck Sequin Bodycon Dress" [ref=e401] [cursor=pointer]:
+                        - /url: https://int.zigzag.lk/products/vneck-sequin-bodycon-dress?variant=45991524172014
+                    - generic [ref=e404]: USD 31.00
+                    - generic [ref=e409]:
+                      - generic [ref=e410] [cursor=pointer]: XS
+                      - generic [ref=e411] [cursor=pointer]: S
+                      - generic [ref=e412] [cursor=pointer]: M
+                - generic [ref=e416]:
+                  - generic [ref=e417]:
+                    - link "Sleeveless Neck Detailed Chiffon Printed Maxi Dress" [ref=e418] [cursor=pointer]:
+                      - /url: /collections/dresses/products/sleeveless-neck-detailed-chiffon-printed-maxi-dress
+                      - img "Sleeveless Neck Detailed Chiffon Printed Maxi Dress" [ref=e420] [cursor=pointer]
+                    - generic [ref=e421]:
+                      - link [ref=e422] [cursor=pointer]:
+                        - /url: /collections/dresses/products/sleeveless-neck-detailed-chiffon-printed-maxi-dress
+                      - generic [ref=e424]: In stock
+                      - link [ref=e426] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e428] [cursor=pointer]
+                    - generic [ref=e431]:
+                      - link [ref=e432] [cursor=pointer]:
+                        - /url: /collections/dresses/products/sleeveless-neck-detailed-chiffon-printed-maxi-dress
+                      - generic [ref=e434]:
+                        - img [ref=e437] [cursor=pointer]
+                        - img [ref=e442] [cursor=pointer]
+                  - generic [ref=e445]:
+                    - heading "Sleeveless Neck Detailed Chiffon Printed Maxi Dress" [level=4] [ref=e447]:
+                      - link "Sleeveless Neck Detailed Chiffon Printed Maxi Dress" [ref=e448] [cursor=pointer]:
+                        - /url: /collections/dresses/products/sleeveless-neck-detailed-chiffon-printed-maxi-dress
+                    - generic [ref=e451]: USD 34.00
+                    - generic [ref=e457] [cursor=pointer]: XS
+                - generic [ref=e461]:
+                  - generic [ref=e462]:
+                    - link "Side Bow Long Sleeve Maxi Maroon Dress" [ref=e463] [cursor=pointer]:
+                      - /url: /collections/dresses/products/side-bow-long-sleeve-maxi-maroon-dress
+                      - img "Side Bow Long Sleeve Maxi Maroon Dress" [ref=e465] [cursor=pointer]
+                    - generic [ref=e466]:
+                      - link [ref=e467] [cursor=pointer]:
+                        - /url: /collections/dresses/products/side-bow-long-sleeve-maxi-maroon-dress
+                      - generic [ref=e469]: In stock
+                      - link [ref=e471] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e473] [cursor=pointer]
+                    - generic [ref=e476]:
+                      - link [ref=e477] [cursor=pointer]:
+                        - /url: /collections/dresses/products/side-bow-long-sleeve-maxi-maroon-dress
+                      - generic [ref=e479]:
+                        - img [ref=e482] [cursor=pointer]
+                        - img [ref=e487] [cursor=pointer]
+                  - generic [ref=e490]:
+                    - heading "Side Bow Long Sleeve Maxi Maroon Dress" [level=4] [ref=e492]:
+                      - link "Side Bow Long Sleeve Maxi Maroon Dress" [ref=e493] [cursor=pointer]:
+                        - /url: /collections/dresses/products/side-bow-long-sleeve-maxi-maroon-dress
+                    - generic [ref=e496]: USD 31.00
+                    - generic [ref=e501]:
+                      - generic [ref=e502] [cursor=pointer]: S
+                      - generic [ref=e503] [cursor=pointer]: M
+                - generic [ref=e507]:
+                  - generic [ref=e508]:
+                    - link "Side Bow Long Sleeve Maxi Blue Dress" [ref=e509] [cursor=pointer]:
+                      - /url: /collections/dresses/products/side-bow-long-sleeve-maxi-blue-dress
+                      - img "Side Bow Long Sleeve Maxi Blue Dress" [ref=e511] [cursor=pointer]
+                    - generic [ref=e512]:
+                      - link [ref=e513] [cursor=pointer]:
+                        - /url: /collections/dresses/products/side-bow-long-sleeve-maxi-blue-dress
+                      - generic [ref=e515]: In stock
+                      - link [ref=e517] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e519] [cursor=pointer]
+                    - generic [ref=e522]:
+                      - link [ref=e523] [cursor=pointer]:
+                        - /url: /collections/dresses/products/side-bow-long-sleeve-maxi-blue-dress
+                      - generic [ref=e525]:
+                        - img [ref=e528] [cursor=pointer]
+                        - img [ref=e533] [cursor=pointer]
+                  - generic [ref=e536]:
+                    - heading "Side Bow Long Sleeve Maxi Blue Dress" [level=4] [ref=e538]:
+                      - link "Side Bow Long Sleeve Maxi Blue Dress" [ref=e539] [cursor=pointer]:
+                        - /url: /collections/dresses/products/side-bow-long-sleeve-maxi-blue-dress
+                    - generic [ref=e542]: USD 31.00
+                    - generic [ref=e548] [cursor=pointer]: S
+                - generic [ref=e552]:
+                  - generic [ref=e553]:
+                    - link "Detailed Floral Attached Mini Dress" [ref=e554] [cursor=pointer]:
+                      - /url: /collections/dresses/products/scoob-neck-floral-attached-mini-dress
+                      - img "Detailed Floral Attached Mini Dress" [ref=e556] [cursor=pointer]
+                    - generic [ref=e557]:
+                      - link [ref=e558] [cursor=pointer]:
+                        - /url: /collections/dresses/products/scoob-neck-floral-attached-mini-dress
+                      - generic [ref=e560]: In stock
+                      - link [ref=e562] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e564] [cursor=pointer]
+                    - generic [ref=e567]:
+                      - link [ref=e568] [cursor=pointer]:
+                        - /url: /collections/dresses/products/scoob-neck-floral-attached-mini-dress
+                      - generic [ref=e570]:
+                        - img [ref=e573] [cursor=pointer]
+                        - img [ref=e578] [cursor=pointer]
+                  - generic [ref=e581]:
+                    - heading "Detailed Floral Attached Mini Dress" [level=4] [ref=e583]:
+                      - link "Detailed Floral Attached Mini Dress" [ref=e584] [cursor=pointer]:
+                        - /url: /collections/dresses/products/scoob-neck-floral-attached-mini-dress
+                    - generic [ref=e587]: USD 27.00
+                    - generic [ref=e593] [cursor=pointer]: XS
+                - generic [ref=e597]:
+                  - generic [ref=e598]:
+                    - link "Long Sleeve Green Colour Chiffon Maxi" [ref=e599] [cursor=pointer]:
+                      - /url: /collections/dresses/products/long-sleeve-green-colour-chiffon-maxi
+                      - img "Long Sleeve Green Colour Chiffon Maxi" [ref=e601] [cursor=pointer]
+                    - generic [ref=e602]:
+                      - link [ref=e603] [cursor=pointer]:
+                        - /url: /collections/dresses/products/long-sleeve-green-colour-chiffon-maxi
+                      - generic [ref=e605]: In stock
+                      - link [ref=e607] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e609] [cursor=pointer]
+                    - generic [ref=e612]:
+                      - link [ref=e613] [cursor=pointer]:
+                        - /url: /collections/dresses/products/long-sleeve-green-colour-chiffon-maxi
+                      - generic [ref=e615]:
+                        - img [ref=e618] [cursor=pointer]
+                        - img [ref=e623] [cursor=pointer]
+                  - generic [ref=e626]:
+                    - heading "Long Sleeve Green Colour Chiffon Maxi" [level=4] [ref=e628]:
+                      - link "Long Sleeve Green Colour Chiffon Maxi" [ref=e629] [cursor=pointer]:
+                        - /url: /collections/dresses/products/long-sleeve-green-colour-chiffon-maxi
+                    - generic [ref=e632]: USD 34.00
+                    - generic [ref=e638] [cursor=pointer]: XS
+                - generic [ref=e642]:
+                  - generic [ref=e643]:
+                    - link "Back Bow Attached Tube Dress" [ref=e644] [cursor=pointer]:
+                      - /url: /collections/dresses/products/front-bow-attached-tube-dress
+                      - img "Back Bow Attached Tube Dress" [ref=e646] [cursor=pointer]
+                    - generic [ref=e647]:
+                      - link [ref=e648] [cursor=pointer]:
+                        - /url: /collections/dresses/products/front-bow-attached-tube-dress
+                      - generic [ref=e650]: In stock
+                      - link [ref=e652] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e654] [cursor=pointer]
+                    - generic [ref=e657]:
+                      - link [ref=e658] [cursor=pointer]:
+                        - /url: /collections/dresses/products/front-bow-attached-tube-dress
+                      - generic [ref=e660]:
+                        - img [ref=e663] [cursor=pointer]
+                        - img [ref=e668] [cursor=pointer]
+                  - generic [ref=e671]:
+                    - heading "Back Bow Attached Tube Dress" [level=4] [ref=e673]:
+                      - link "Back Bow Attached Tube Dress" [ref=e674] [cursor=pointer]:
+                        - /url: /collections/dresses/products/front-bow-attached-tube-dress
+                    - generic [ref=e677]: USD 24.00
+                    - generic [ref=e683] [cursor=pointer]: S
+                - generic [ref=e687]:
+                  - generic [ref=e688]:
+                    - link "Deep Vneck Strappy Embellished White Maxi Dress" [ref=e689] [cursor=pointer]:
+                      - /url: /collections/dresses/products/deep-vneck-strappy-embellished-white-maxi-dress
+                      - img "Deep Vneck Strappy Embellished White Maxi Dress" [ref=e691] [cursor=pointer]
+                    - generic [ref=e692]:
+                      - link [ref=e693] [cursor=pointer]:
+                        - /url: /collections/dresses/products/deep-vneck-strappy-embellished-white-maxi-dress
+                      - generic [ref=e695]: In stock
+                      - link [ref=e697] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e699] [cursor=pointer]
+                    - generic [ref=e702]:
+                      - link [ref=e703] [cursor=pointer]:
+                        - /url: /collections/dresses/products/deep-vneck-strappy-embellished-white-maxi-dress
+                      - generic [ref=e705]:
+                        - img [ref=e708] [cursor=pointer]
+                        - img [ref=e713] [cursor=pointer]
+                  - generic [ref=e716]:
+                    - heading "Deep Vneck Strappy Embellished White Maxi Dress" [level=4] [ref=e718]:
+                      - link "Deep Vneck Strappy Embellished White Maxi Dress" [ref=e719] [cursor=pointer]:
+                        - /url: /collections/dresses/products/deep-vneck-strappy-embellished-white-maxi-dress
+                    - generic [ref=e722]: USD 61.00
+                    - generic [ref=e727]:
+                      - generic [ref=e728] [cursor=pointer]: XS
+                      - generic [ref=e729] [cursor=pointer]: M
+                - generic [ref=e733]:
+                  - generic [ref=e734]:
+                    - link "Cowl Neck Satin Maxi Dress" [ref=e735] [cursor=pointer]:
+                      - /url: /collections/dresses/products/cowl-neck-satin-maxi-dress-1
+                      - img "Cowl Neck Satin Maxi Dress" [ref=e737] [cursor=pointer]
+                    - generic [ref=e738]:
+                      - link [ref=e739] [cursor=pointer]:
+                        - /url: /collections/dresses/products/cowl-neck-satin-maxi-dress-1
+                      - generic [ref=e741]: In stock
+                      - link [ref=e743] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e745] [cursor=pointer]
+                    - generic [ref=e748]:
+                      - link [ref=e749] [cursor=pointer]:
+                        - /url: /collections/dresses/products/cowl-neck-satin-maxi-dress-1
+                      - generic [ref=e751]:
+                        - img [ref=e754] [cursor=pointer]
+                        - img [ref=e759] [cursor=pointer]
+                  - generic [ref=e762]:
+                    - heading "Cowl Neck Satin Maxi Dress" [level=4] [ref=e764]:
+                      - link "Cowl Neck Satin Maxi Dress" [ref=e765] [cursor=pointer]:
+                        - /url: /collections/dresses/products/cowl-neck-satin-maxi-dress-1
+                    - generic [ref=e768]: USD 27.00
+                    - generic [ref=e773]:
+                      - generic [ref=e774] [cursor=pointer]: XS
+                      - generic [ref=e775] [cursor=pointer]: M
+                - generic [ref=e779]:
+                  - generic [ref=e780]:
+                    - link "Bodycon Ponte Dress - Pink" [ref=e781] [cursor=pointer]:
+                      - /url: /collections/dresses/products/bodycon-ponte-dress-pink
+                      - img "Bodycon Ponte Dress - Pink" [ref=e783] [cursor=pointer]
+                    - generic [ref=e784]:
+                      - link [ref=e785] [cursor=pointer]:
+                        - /url: /collections/dresses/products/bodycon-ponte-dress-pink
+                      - generic [ref=e787]: In stock
+                      - link [ref=e789] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e791] [cursor=pointer]
+                    - generic [ref=e794]:
+                      - link [ref=e795] [cursor=pointer]:
+                        - /url: /collections/dresses/products/bodycon-ponte-dress-pink
+                      - generic [ref=e797]:
+                        - img [ref=e800] [cursor=pointer]
+                        - img [ref=e805] [cursor=pointer]
+                  - generic [ref=e808]:
+                    - heading "Bodycon Ponte Dress - Pink" [level=4] [ref=e810]:
+                      - link "Bodycon Ponte Dress - Pink" [ref=e811] [cursor=pointer]:
+                        - /url: /collections/dresses/products/bodycon-ponte-dress-pink
+                    - generic [ref=e814]: USD 24.00
+                    - generic [ref=e820] [cursor=pointer]: XS
+                - generic [ref=e824]:
+                  - generic [ref=e825]:
+                    - link "Vneck Tulip Printed Chiffon Maxi Dress" [ref=e826] [cursor=pointer]:
+                      - /url: /collections/dresses/products/vneck-tulip-printed-chiffon-maxi-dress
+                      - img "Vneck Tulip Printed Chiffon Maxi Dress" [ref=e828] [cursor=pointer]
+                    - generic [ref=e829]:
+                      - link [ref=e830] [cursor=pointer]:
+                        - /url: /collections/dresses/products/vneck-tulip-printed-chiffon-maxi-dress
+                      - generic [ref=e832]: In stock
+                      - link [ref=e834] [cursor=pointer]:
+                        - /url: ""
+                        - img [ref=e836] [cursor=pointer]
+                    - generic [ref=e839]:
+                      - link [ref=e840] [cursor=pointer]:
+                        - /url: /collections/dresses/products/vneck-tulip-printed-chiffon-maxi-dress
+                      - generic [ref=e842]:
+                        - img [ref=e845] [cursor=pointer]
+                        - img [ref=e850] [cursor=pointer]
+                  - generic [ref=e853]:
+                    - heading "Vneck Tulip Printed Chiffon Maxi Dress" [level=4] [ref=e855]:
+                      - link "Vneck Tulip Printed Chiffon Maxi Dress" [ref=e856] [cursor=pointer]:
+                        - /url: /collections/dresses/products/vneck-tulip-printed-chiffon-maxi-dress
+                    - generic [ref=e859]: USD 27.00
+                    - generic [ref=e864]:
+                      - generic [ref=e865] [cursor=pointer]: XS
+                      - generic [ref=e866] [cursor=pointer]: M
+                      - generic [ref=e867] [cursor=pointer]: XL
+              - generic [ref=e869]:
+                - navigation:
+                  - generic:
+                    - link "Next":
+                      - /url: /collections/dresses?page=2&phcursor=eyJhbGciOiJIUzI1NiJ9.eyJzayI6InBvc2l0aW9uIiwic3YiOjQ0LCJkIjoiZiIsInVpZCI6MzY3MTY2Njc0MzcyOTQsImwiOjEyLCJvIjowLCJyIjoiQ0RQIiwidiI6MSwicCI6Mn0.lsJOUjLbnxAvEogxSjXogEpCZOiygaBlt5sgfhS85dE
+                      - generic: LOADING
+  - generic:
+    - generic:
+      - contentinfo [ref=e874]:
+        - generic [ref=e877]:
+          - generic [ref=e879]:
+            - generic [ref=e881]:
+              - heading "QUICK LINKS" [level=5] [ref=e883]
+              - list [ref=e885]:
+                - generic [ref=e886]:
+                  - listitem [ref=e887]:
+                    - link "About Us" [ref=e888] [cursor=pointer]:
+                      - /url: /pages/about-us
+                  - listitem [ref=e889]:
+                    - link "International Shipping" [ref=e890] [cursor=pointer]:
+                      - /url: /pages/international-shipping
+                  - listitem [ref=e891]:
+                    - link "FAQ" [ref=e892] [cursor=pointer]:
+                      - /url: /pages/faq
+                  - listitem [ref=e893]:
+                    - link "Exchange Policy" [ref=e894] [cursor=pointer]:
+                      - /url: /pages/exchange-policy
+                  - listitem [ref=e895]:
+                    - link "Size Guide" [ref=e896] [cursor=pointer]:
+                      - /url: /pages/size-guide
+                  - listitem [ref=e897]:
+                    - link "Contact Us" [ref=e898] [cursor=pointer]:
+                      - /url: /pages/contact-us
+                  - listitem [ref=e899]:
+                    - link "Privacy Policy" [ref=e900] [cursor=pointer]:
+                      - /url: /pages/privacy-policy
+                  - listitem [ref=e901]:
+                    - link "Terms Of Use" [ref=e902] [cursor=pointer]:
+                      - /url: /pages/terms-of-use
+            - generic [ref=e904]:
+              - heading "HERE TO HELP" [level=5] [ref=e906]
+              - list [ref=e908]:
+                - listitem [ref=e910]:
+                  - link "Customer care support" [ref=e911] [cursor=pointer]:
+                    - /url: /pages/online-customer-care
+          - generic [ref=e912]:
+            - generic [ref=e913]:
+              - generic [ref=e914]:
+                - heading "Newsletter subscription" [level=5] [ref=e915]
+                - paragraph [ref=e916]: Sign up for Zigzag updates to receive information about new arrivals, offers & promos.
+              - generic [ref=e918]:
+                - textbox "Enter Your Email Address" [ref=e919]
+                - button "SUBSCRIBE!" [ref=e920] [cursor=pointer]
+            - generic [ref=e922]:
+              - heading "Follow us" [level=5] [ref=e923]
+              - generic [ref=e924]:
+                - link [ref=e925] [cursor=pointer]:
+                  - /url: https://www.facebook.com/zigzag.lk
+                  - img [ref=e927] [cursor=pointer]
+                - link [ref=e929] [cursor=pointer]:
+                  - /url: https://www.instagram.com/zigzag.lk/
+                  - img [ref=e931] [cursor=pointer]
+                - link [ref=e933] [cursor=pointer]:
+                  - /url: https://www.pinterest.com/zigzaglk/
+                  - img [ref=e935] [cursor=pointer]
+        - generic [ref=e940]:
+          - generic [ref=e941]:
+            - link "GLOBAL ZIGZAG GLOBAL ZIGZAG" [ref=e944] [cursor=pointer]:
+              - /url: /
+              - img "GLOBAL ZIGZAG" [ref=e946] [cursor=pointer]
+              - text: GLOBAL ZIGZAG
+            - generic [ref=e948]:
+              - text: Copyright © 2025,
+              - link "GLOBAL ZIGZAG" [ref=e949] [cursor=pointer]:
+                - /url: /
+              - text: .
+              - link:
+                - /url: https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore
+          - generic [ref=e953]:
+            - img [ref=e955]
+            - img [ref=e975]
+            - img [ref=e982]
+            - img [ref=e989]
+      - link [ref=e992] [cursor=pointer]:
+        - /url: "#header"
+        - img [ref=e994] [cursor=pointer]
+  - text: "* * * * * *"
+  - generic:
+    - iframe [ref=e997]:
+      - button "Chat widget" [ref=f1e4] [cursor=pointer]:
+        - img "Opens Chat This icon Opens the chat window." [ref=f1e7] [cursor=pointer]
+    - iframe [ref=e998]:
+      - button "Close Chat attention grabber" [ref=f2e3] [cursor=pointer]:
+        - generic [ref=f2e4] [cursor=pointer]:
+          - button "Close" [ref=f2e5] [cursor=pointer]: 
+          - img "Chat attention grabber" [ref=f2e6] [cursor=pointer]
+```

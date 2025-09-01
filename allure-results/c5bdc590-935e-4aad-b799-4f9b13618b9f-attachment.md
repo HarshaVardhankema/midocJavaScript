@@ -1,0 +1,171 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e6]:
+    - generic [ref=e8]:
+      - img [ref=e9]
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - link "Dashboard" [ref=e12] [cursor=pointer]:
+            - /url: /home
+            - generic [ref=e13] [cursor=pointer]:
+              - img
+              - paragraph [ref=e14] [cursor=pointer]: Dashboard
+          - link "Visits" [ref=e15] [cursor=pointer]:
+            - /url: /visits
+            - generic [ref=e16] [cursor=pointer]:
+              - img
+              - paragraph [ref=e17] [cursor=pointer]: Visits
+          - link "Messages" [ref=e18] [cursor=pointer]:
+            - /url: /messages
+            - generic [ref=e19] [cursor=pointer]:
+              - img [ref=e20] [cursor=pointer]
+              - paragraph [ref=e21] [cursor=pointer]: Messages
+          - link "Patients" [ref=e22] [cursor=pointer]:
+            - /url: /patients
+            - generic [ref=e23] [cursor=pointer]:
+              - img [ref=e24] [cursor=pointer]
+              - paragraph [ref=e25] [cursor=pointer]: Patients
+          - link "IPD Patients" [ref=e26] [cursor=pointer]:
+            - /url: /ipdpatients
+            - generic [ref=e27] [cursor=pointer]:
+              - img [ref=e28] [cursor=pointer]
+              - paragraph [ref=e29] [cursor=pointer]: IPD Patients
+          - link "Orders" [ref=e30] [cursor=pointer]:
+            - /url: /prescriptions
+            - generic [ref=e31] [cursor=pointer]:
+              - img
+              - paragraph [ref=e32] [cursor=pointer]: Orders
+          - link "Medicines" [ref=e33] [cursor=pointer]:
+            - /url: /medicines
+            - generic [ref=e34] [cursor=pointer]:
+              - img
+              - paragraph [ref=e35] [cursor=pointer]: Medicines
+          - link "Reports" [ref=e36] [cursor=pointer]:
+            - /url: /reports
+            - generic [ref=e37] [cursor=pointer]:
+              - img [ref=e38] [cursor=pointer]
+              - paragraph [ref=e39] [cursor=pointer]: Reports
+          - link "Notifications" [ref=e40] [cursor=pointer]:
+            - /url: /notifications
+            - generic [ref=e41] [cursor=pointer]:
+              - img
+              - paragraph [ref=e42] [cursor=pointer]: Notifications
+          - generic [ref=e43] [cursor=pointer]:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - paragraph: Apps
+        - generic [ref=e45] [cursor=pointer]:
+          - generic:
+            - generic:
+              - link:
+                - /url: /doctorprofile
+                - generic:
+                  - img
+    - generic [ref=e47]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - img
+          - generic [ref=e52]:
+            - paragraph [ref=e53]: Good morning, Leo Messi
+            - paragraph [ref=e54]:
+              - text: You have
+              - strong [ref=e55]: visits
+              - text: scheduled today.
+          - generic [ref=e57]:
+            - button "Aira - Chat" [ref=e61] [cursor=pointer]:
+              - img
+              - paragraph [ref=e63] [cursor=pointer]: Aira - Chat
+            - generic [ref=e64]:
+              - img
+              - paragraph [ref=e65]: Super User
+          - text: "00"
+        - separator [ref=e66]
+      - generic [ref=e67]:
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - link "total revenue $ - compared to last month" [ref=e71] [cursor=pointer]:
+              - /url: /totalrevenue
+              - generic [ref=e72] [cursor=pointer]:
+                - paragraph [ref=e74] [cursor=pointer]: total revenue
+                - generic [ref=e75] [cursor=pointer]:
+                  - paragraph [ref=e76] [cursor=pointer]: $
+                  - generic [ref=e77] [cursor=pointer]:
+                    - paragraph [ref=e78] [cursor=pointer]: "-"
+                    - paragraph [ref=e79] [cursor=pointer]: compared to last month
+            - generic:
+              - paragraph
+          - generic [ref=e80]:
+            - link "Total visit hours hrs - compared to last month" [ref=e81] [cursor=pointer]:
+              - /url: /totalrevenue
+              - generic [ref=e82] [cursor=pointer]:
+                - paragraph [ref=e84] [cursor=pointer]: Total visit hours
+                - generic [ref=e85] [cursor=pointer]:
+                  - paragraph [ref=e86] [cursor=pointer]: hrs
+                  - generic [ref=e87] [cursor=pointer]:
+                    - paragraph [ref=e88] [cursor=pointer]: "-"
+                    - paragraph [ref=e89] [cursor=pointer]: compared to last month
+            - generic:
+              - paragraph
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - paragraph [ref=e93]: Total visits
+              - generic [ref=e94]:
+                - paragraph
+                - generic [ref=e95]:
+                  - paragraph [ref=e96]: "-"
+                  - paragraph [ref=e97]: compared to last month
+            - generic:
+              - paragraph
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - table [ref=e101]:
+              - rowgroup [ref=e102]:
+                - row "Patient Latest Visit Repeat Rate Total Revenue Total Visits Actions" [ref=e103]:
+                  - cell "Patient" [ref=e104]
+                  - cell "Latest Visit" [ref=e105]
+                  - cell "Repeat Rate" [ref=e106]
+                  - cell "Total Revenue" [ref=e107]
+                  - cell "Total Visits" [ref=e108]
+                  - cell "Actions" [ref=e109]
+              - rowgroup [ref=e110]:
+                - row "No data available..." [ref=e111]:
+                  - cell "No data available..." [ref=e112]
+            - generic [ref=e114]:
+              - generic [ref=e115]:
+                - paragraph [ref=e116]: Boost your visibility
+                - paragraph [ref=e117]:
+                  - text: Share Your Expertise, Expand Your Reach,
+                  - text: and Attract More Patients.
+              - text: "0"
+            - generic [ref=e119]:
+              - paragraph [ref=e120]: A PRODUCT OF
+              - img [ref=e121]
+          - generic [ref=e122]:
+            - generic [ref=e123]:
+              - heading "Quick Links" [level=2] [ref=e124]
+              - generic [ref=e125]:
+                - link "Networked Care" [ref=e127] [cursor=pointer]:
+                  - /url: /branches
+                  - text: Networked Care
+                - link "New visit" [ref=e130] [cursor=pointer]:
+                  - /url: "#"
+                  - text: New visit
+                - link "Discharge Summary Notes" [ref=e133] [cursor=pointer]:
+                  - /url: /dischargesummary
+                  - text: Discharge Summary Notes
+            - generic [ref=e135]:
+              - heading "Activity" [level=2] [ref=e136]
+              - paragraph [ref=e140]: No records.
+  - generic [ref=e141]:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

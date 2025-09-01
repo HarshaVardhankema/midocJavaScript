@@ -1,0 +1,186 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - navigation [ref=e6]:
+        - img "Logo" [ref=e8] [cursor=pointer]
+        - generic [ref=e9]:
+          - link "Home Home" [ref=e10] [cursor=pointer]:
+            - /url: /home
+            - img "Home" [ref=e11] [cursor=pointer]
+            - generic [ref=e12] [cursor=pointer]: Home
+          - link "My Health My Health" [ref=e13] [cursor=pointer]:
+            - /url: /myhealth
+            - img "My Health" [ref=e14] [cursor=pointer]
+            - generic [ref=e15] [cursor=pointer]: My Health
+          - link "Appointments Appointments" [ref=e16] [cursor=pointer]:
+            - /url: /appointments
+            - img "Appointments" [ref=e17] [cursor=pointer]
+            - generic [ref=e18] [cursor=pointer]: Appointments
+          - link "Chat Chat" [ref=e19] [cursor=pointer]:
+            - /url: /chat
+            - img "Chat" [ref=e20] [cursor=pointer]
+            - generic [ref=e21] [cursor=pointer]: Chat
+          - link "Profile Profile" [ref=e22] [cursor=pointer]:
+            - /url: /profile
+            - img "Profile" [ref=e23] [cursor=pointer]
+            - generic [ref=e24] [cursor=pointer]: Profile
+        - generic [ref=e26]:
+          - button "Please select location" [ref=e27] [cursor=pointer]:
+            - img [ref=e28] [cursor=pointer]
+            - generic [ref=e29] [cursor=pointer]: Please select location
+            - img [ref=e30] [cursor=pointer]
+          - button [ref=e31] [cursor=pointer]:
+            - img [ref=e32] [cursor=pointer]
+          - button "Ben Stock" [ref=e33] [cursor=pointer]:
+            - button "Ben Stock" [ref=e34] [cursor=pointer]:
+              - generic:
+                - generic:
+                  - img
+                  - paragraph: Ben Stock
+      - navigation [ref=e35]:
+        - button "High Lander" [ref=e37] [cursor=pointer]:
+          - img [ref=e38] [cursor=pointer]
+          - heading "High Lander" [level=1] [ref=e39] [cursor=pointer]
+        - generic [ref=e40]:
+          - heading [level=1]
+    - generic [ref=e42]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - img [ref=e53]
+              - generic [ref=e54]:
+                - paragraph [ref=e55]: Cardiology
+                - paragraph [ref=e56]: High Lander
+                - paragraph [ref=e57]: BAMS
+            - generic [ref=e58]:
+              - generic [ref=e59]:
+                - img [ref=e60]
+                - paragraph [ref=e61]: $50.00
+              - generic [ref=e63]:
+                - img [ref=e64]
+                - paragraph [ref=e65]: 4 +yrs
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - heading "QUALIFICATION" [level=2] [ref=e70]
+              - img [ref=e72]
+            - paragraph [ref=e74]: BAMS
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - heading "services & procedures" [level=2] [ref=e79]
+              - img [ref=e81]
+            - generic [ref=e86]:
+              - img [ref=e87]
+              - paragraph [ref=e88]: General Health Check-ups
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - heading "Hospital details" [level=2] [ref=e93]
+              - img [ref=e95]
+            - generic [ref=e97]: No data
+          - paragraph [ref=e98]:
+            - strong [ref=e99]: "Refund Policy:"
+            - text: In the rare event of dissatisfaction with a consultation, please contact our support team within 48 hours for a refund.
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: Book appointment
+            - paragraph [ref=e104]: Select a timeslot
+          - generic [ref=e106]:
+            - generic [ref=e108]:
+              - generic [ref=e109]:
+                - generic [ref=e110]:
+                  - img "icon" [ref=e111]
+                  - paragraph [ref=e112]: Morning
+                  - paragraph [ref=e113]: 17 slots
+                - generic [ref=e114]:
+                  - button "09:00" [disabled] [ref=e115]
+                  - button "09:10" [disabled] [ref=e116]
+                  - button "09:20" [disabled] [ref=e117]
+                  - button "09:30" [disabled] [ref=e118]
+                  - button "09:40" [disabled] [ref=e119]
+                  - button "09:50" [disabled] [ref=e120]
+                  - button "10:10" [ref=e121] [cursor=pointer]
+                  - button "10:20" [ref=e122] [cursor=pointer]
+                  - button "10:30" [ref=e123] [cursor=pointer]
+                  - button "10:40" [ref=e124] [cursor=pointer]
+                  - button "10:50" [ref=e125] [cursor=pointer]
+                  - button "11:00" [ref=e126] [cursor=pointer]
+                  - button "11:10" [ref=e127] [cursor=pointer]
+                  - button "11:20" [ref=e128] [cursor=pointer]
+                  - button "11:30" [ref=e129] [cursor=pointer]
+                  - button "11:40" [ref=e130] [cursor=pointer]
+                  - button "11:50" [ref=e131] [cursor=pointer]
+              - generic [ref=e132]:
+                - generic [ref=e133]:
+                  - img "icon" [ref=e134]
+                  - paragraph [ref=e135]: Afternoon
+                  - paragraph [ref=e136]: 36 slots
+                - generic [ref=e137]:
+                  - button "12:00" [ref=e138] [cursor=pointer]
+                  - button "12:10" [ref=e139] [cursor=pointer]
+                  - button "12:20" [ref=e140] [cursor=pointer]
+                  - button "12:30" [ref=e141] [cursor=pointer]
+                  - button "12:40" [ref=e142] [cursor=pointer]
+                  - button "12:50" [ref=e143] [cursor=pointer]
+                  - button "13:00" [ref=e144] [cursor=pointer]
+                  - button "13:10" [ref=e145] [cursor=pointer]
+                  - button "13:20" [ref=e146] [cursor=pointer]
+                  - button "13:30" [ref=e147] [cursor=pointer]
+                  - button "13:40" [ref=e148] [cursor=pointer]
+                  - button "13:50" [ref=e149] [cursor=pointer]
+                  - button "14:00" [ref=e150] [cursor=pointer]
+                  - button "14:10" [ref=e151] [cursor=pointer]
+                  - button "14:20" [ref=e152] [cursor=pointer]
+                  - button "14:30" [ref=e153] [cursor=pointer]
+                  - button "14:40" [ref=e154] [cursor=pointer]
+                  - button "14:50" [ref=e155] [cursor=pointer]
+                  - button "15:00" [ref=e156] [cursor=pointer]
+                  - button "15:10" [ref=e157] [cursor=pointer]
+                  - button "15:20" [ref=e158] [cursor=pointer]
+                  - button "15:30" [ref=e159] [cursor=pointer]
+                  - button "15:40" [ref=e160] [cursor=pointer]
+                  - button "15:50" [ref=e161] [cursor=pointer]
+                  - button "16:00" [ref=e162] [cursor=pointer]
+                  - button "16:10" [ref=e163] [cursor=pointer]
+                  - button "16:20" [ref=e164] [cursor=pointer]
+                  - button "16:30" [ref=e165] [cursor=pointer]
+                  - button "16:40" [ref=e166] [cursor=pointer]
+                  - button "16:50" [ref=e167] [cursor=pointer]
+                  - button "17:00" [ref=e168] [cursor=pointer]
+                  - button "17:10" [ref=e169] [cursor=pointer]
+                  - button "17:20" [ref=e170] [cursor=pointer]
+                  - button "17:30" [ref=e171] [cursor=pointer]
+                  - button "17:40" [ref=e172] [cursor=pointer]
+                  - button "17:50" [ref=e173] [cursor=pointer]
+              - generic [ref=e175]:
+                - img "icon" [ref=e176]
+                - paragraph [ref=e177]: Evening
+                - paragraph [ref=e178]: 0 slots
+              - generic [ref=e180]:
+                - img "icon" [ref=e181]
+                - paragraph [ref=e182]: Night
+                - paragraph [ref=e183]: 0 slots
+            - group [ref=e184]:
+              - generic [ref=e185]:
+                - textbox "Selected date" [ref=e186]: Sun, 31 Aug
+                - paragraph [ref=e188] [cursor=pointer]: Change
+              - generic: Selected date
+            - separator [ref=e189]
+            - textbox "Chief complaint" [ref=e190]
+            - button "Book Appointment" [ref=e191] [cursor=pointer]
+      - contentinfo [ref=e192]:
+        - generic [ref=e193]:
+          - paragraph [ref=e194]: © 2025 Midoc, Inc.
+          - generic [ref=e195]:
+            - paragraph [ref=e196]: A PRODUCT OF
+            - img [ref=e197]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

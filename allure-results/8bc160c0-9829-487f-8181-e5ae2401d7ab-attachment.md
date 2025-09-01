@@ -1,0 +1,111 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - navigation [ref=e6]:
+        - img "Logo" [ref=e8] [cursor=pointer]
+        - generic [ref=e9]:
+          - link "Home Home" [ref=e10] [cursor=pointer]:
+            - /url: /home
+            - img "Home" [ref=e11] [cursor=pointer]
+            - generic [ref=e12] [cursor=pointer]: Home
+          - link "My Health My Health" [ref=e13] [cursor=pointer]:
+            - /url: /myhealth
+            - img "My Health" [ref=e14] [cursor=pointer]
+            - generic [ref=e15] [cursor=pointer]: My Health
+          - link "Appointments Appointments" [ref=e16] [cursor=pointer]:
+            - /url: /appointments
+            - img "Appointments" [ref=e17] [cursor=pointer]
+            - generic [ref=e18] [cursor=pointer]: Appointments
+          - link "Chat Chat" [ref=e19] [cursor=pointer]:
+            - /url: /chat
+            - img "Chat" [ref=e20] [cursor=pointer]
+            - generic [ref=e21] [cursor=pointer]: Chat
+          - link "Profile Profile" [ref=e22] [cursor=pointer]:
+            - /url: /profile
+            - img "Profile" [ref=e23] [cursor=pointer]
+            - generic [ref=e24] [cursor=pointer]: Profile
+        - generic [ref=e26]:
+          - button "Please select location" [ref=e27] [cursor=pointer]:
+            - img [ref=e28] [cursor=pointer]
+            - generic [ref=e29] [cursor=pointer]: Please select location
+            - img [ref=e30] [cursor=pointer]
+          - button [ref=e31] [cursor=pointer]:
+            - img [ref=e32] [cursor=pointer]
+          - button "Olura Jenson" [ref=e33] [cursor=pointer]:
+            - button "Olura Jenson" [ref=e34] [cursor=pointer]:
+              - generic:
+                - generic:
+                  - img
+                  - paragraph: Olura Jenson
+      - button "Ask a Doctor" [ref=e35] [cursor=pointer]:
+        - img [ref=e36] [cursor=pointer]
+        - paragraph [ref=e38] [cursor=pointer]: Ask a Doctor
+      - button "Aira - AI Chat with your AI health guide" [ref=e39] [cursor=pointer]:
+        - img [ref=e40] [cursor=pointer]
+        - generic [ref=e41] [cursor=pointer]:
+          - paragraph [ref=e42] [cursor=pointer]: Aira - AI
+          - paragraph [ref=e43] [cursor=pointer]: Chat with your AI health guide
+      - navigation [ref=e44]:
+        - button "Cardiology" [ref=e46] [cursor=pointer]:
+          - img [ref=e47] [cursor=pointer]
+          - heading "Cardiology" [level=1] [ref=e48] [cursor=pointer]
+        - generic [ref=e49]:
+          - heading [level=1]
+        - generic [ref=e51]:
+          - button [ref=e52] [cursor=pointer]:
+            - img [ref=e53] [cursor=pointer]
+          - button [ref=e54] [cursor=pointer]:
+            - img [ref=e55] [cursor=pointer]
+    - generic [ref=e56]:
+      - group [ref=e58]:
+        - generic [ref=e59]:
+          - textbox "Search" [active] [ref=e60]: highlander
+          - generic [ref=e61]: Search
+          - button [ref=e63] [cursor=pointer]:
+            - img [ref=e64] [cursor=pointer]
+      - tablist [ref=e67]:
+        - tab "Relevance" [selected] [ref=e68] [cursor=pointer]
+        - tab "Experience" [ref=e69] [cursor=pointer]
+        - tab "Cost" [ref=e70] [cursor=pointer]
+      - generic [ref=e75]:
+        - generic [ref=e77]:
+          - generic [ref=e79]:
+            - img [ref=e81]
+            - generic [ref=e82]:
+              - paragraph [ref=e83]: Cardiology
+              - paragraph [ref=e84]: High Lander
+              - paragraph [ref=e85]: BAMS
+          - separator [ref=e86]
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - img [ref=e89]
+              - paragraph [ref=e90]: "-"
+            - generic [ref=e91]:
+              - img [ref=e92]
+              - paragraph [ref=e93]: 4 years of experience
+            - generic [ref=e94]:
+              - img [ref=e95]
+              - paragraph [ref=e96]: Zen Hospital
+          - generic [ref=e98]:
+            - img [ref=e99]
+            - paragraph [ref=e100]: $50
+        - button "Book appointment" [ref=e102] [cursor=pointer]:
+          - generic [ref=e103] [cursor=pointer]: Book appointment
+          - img [ref=e105] [cursor=pointer]
+      - contentinfo [ref=e106]:
+        - generic [ref=e107]:
+          - paragraph [ref=e108]: © 2025 Midoc, Inc.
+          - generic [ref=e109]:
+            - paragraph [ref=e110]: A PRODUCT OF
+            - img [ref=e111]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

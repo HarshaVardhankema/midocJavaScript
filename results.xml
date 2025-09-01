@@ -1,0 +1,13 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="27.64096100000001">
+<testsuite name="visits.spec.js" timestamp="2025-09-01T07:07:29.358Z" hostname="chromium" tests="1" failures="0" skipped="0" time="24.955" errors="0">
+<testcase name="zigzag" classname="visits.spec.js" time="24.955">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\visits-zigzag-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\visits-zigzag-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

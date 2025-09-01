@@ -1,0 +1,89 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e9]:
+        - paragraph [ref=e10]:
+          - text: Signup with us in
+          - text: five simple steps
+        - generic [ref=e11]:
+          - paragraph [ref=e13]: "1"
+          - paragraph [ref=e14]: Personal details
+        - generic [ref=e15]:
+          - paragraph [ref=e17]: "2"
+          - paragraph [ref=e18]: Professional details
+        - generic [ref=e19]:
+          - paragraph [ref=e21]: "3"
+          - paragraph [ref=e22]: Speciality & Diagnose
+        - generic [ref=e23]:
+          - paragraph [ref=e25]: "4"
+          - paragraph [ref=e26]: Upload documents
+        - generic [ref=e27]:
+          - paragraph [ref=e29]: "5"
+          - paragraph [ref=e30]: Subscription plan
+      - paragraph [ref=e32]: © 2025 midoc, Inc.
+    - generic [ref=e33]:
+      - button [ref=e35] [cursor=pointer]:
+        - img [ref=e36] [cursor=pointer]
+      - generic [ref=e40]:
+        - paragraph [ref=e41]:
+          - text: Let’s start with your
+          - text: personal details
+        - generic [ref=e42]:
+          - img [ref=e43]
+          - button [ref=e44] [cursor=pointer]:
+            - img [ref=e45] [cursor=pointer]
+        - group [ref=e46]:
+          - textbox "First Name*" [ref=e47]: Leo
+          - generic: First Name*
+        - group [ref=e48]:
+          - textbox "Last Name" [ref=e49]: Jordann
+          - generic: Last Name
+        - group [ref=e50]:
+          - generic [ref=e51]:
+            - textbox [ref=e52] [cursor=pointer]: Female
+            - button [ref=e54] [cursor=pointer]:
+              - generic:
+                - img
+          - generic: Gender
+        - group [ref=e55]:
+          - textbox "Date of Birth" [ref=e57]: 21-05-1980
+          - generic: Date of Birth
+        - generic [ref=e59]:
+          - generic [ref=e61]:
+            - button "Flag +1" [ref=e63] [cursor=pointer]:
+              - generic [ref=e64] [cursor=pointer]:
+                - img "Flag" [ref=e65] [cursor=pointer]
+                - generic [ref=e66] [cursor=pointer]: "+1"
+              - img [ref=e67] [cursor=pointer]
+            - textbox "Phone number*" [ref=e71]: "9654145034"
+          - group [ref=e72]:
+            - textbox "Enter Email Address*" [ref=e73]: Leo34@gmail.com
+            - generic: Enter Email Address*
+          - group [ref=e74]:
+            - generic [ref=e75]:
+              - textbox "Enter Your Password*" [ref=e76]: midoc123
+              - generic: Enter Your Password*
+              - button [ref=e78] [cursor=pointer]:
+                - img [ref=e79] [cursor=pointer]
+        - generic [ref=e80]:
+          - img [ref=e82]
+          - paragraph [ref=e83]: Your information is safe with us.
+        - button "Continue" [active] [ref=e85] [cursor=pointer]
+  - generic [ref=e86]:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom":
+      - status [ref=e87]:
+        - generic [ref=e88]:
+          - img [ref=e90]
+          - generic [ref=e92]: Email already exists
+          - button "Close" [ref=e93] [cursor=pointer]:
+            - img [ref=e94] [cursor=pointer]
+    - region "Notifications-bottom-right"
+```

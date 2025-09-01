@@ -1,0 +1,653 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e9]:
+        - paragraph [ref=e10]: Signup with us in five simple steps
+        - generic [ref=e11]:
+          - paragraph [ref=e13]: "1"
+          - paragraph [ref=e14]: Personal details
+        - generic [ref=e15]:
+          - paragraph [ref=e17]: "2"
+          - paragraph [ref=e18]: Professional details
+        - generic [ref=e19]:
+          - paragraph [ref=e21]: "3"
+          - paragraph [ref=e22]: Speciality & Diagnose
+        - generic [ref=e23]:
+          - paragraph [ref=e25]: "4"
+          - paragraph [ref=e26]: Upload documents
+        - generic [ref=e27]:
+          - paragraph [ref=e29]: "5"
+          - paragraph [ref=e30]: Subscription plan
+      - paragraph [ref=e32]: © 2025 midoc, Inc.
+    - generic [ref=e33]:
+      - button [ref=e35] [cursor=pointer]:
+        - img [ref=e36] [cursor=pointer]
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - paragraph [ref=e42]: Select your subscription plan
+          - radiogroup [ref=e44]:
+            - generic [ref=e47] [cursor=pointer]:
+              - generic [ref=e48] [cursor=pointer]:
+                - generic [ref=e49] [cursor=pointer]:
+                  - paragraph [ref=e50] [cursor=pointer]: Basic
+                  - radio [ref=e52]
+                - paragraph [ref=e54] [cursor=pointer]:
+                  - text: $ 0/
+                  - generic [ref=e55] [cursor=pointer]: "*Billed anually"
+              - separator [ref=e56] [cursor=pointer]
+            - generic [ref=e58] [cursor=pointer]:
+              - generic [ref=e60] [cursor=pointer]:
+                - generic [ref=e61] [cursor=pointer]:
+                  - paragraph [ref=e62] [cursor=pointer]: Standard
+                  - radio [checked] [ref=e64]
+                - paragraph [ref=e66] [cursor=pointer]:
+                  - text: $ 133.99/
+                  - generic [ref=e67] [cursor=pointer]: "*Billed anually"
+              - generic [ref=e69] [cursor=pointer]:
+                - generic [ref=e70] [cursor=pointer]:
+                  - img [ref=e71] [cursor=pointer]
+                  - paragraph [ref=e72] [cursor=pointer]: 1 user
+                - generic [ref=e73] [cursor=pointer]:
+                  - img [ref=e74] [cursor=pointer]
+                  - paragraph [ref=e75] [cursor=pointer]: 2 Million AI tokens
+                - generic [ref=e76] [cursor=pointer]:
+                  - img [ref=e77] [cursor=pointer]
+                  - paragraph [ref=e78] [cursor=pointer]: Unlimited website publishing
+                - generic [ref=e79] [cursor=pointer]:
+                  - img [ref=e80] [cursor=pointer]
+                  - paragraph [ref=e81] [cursor=pointer]: $75 credit for every 300 appointments
+            - generic [ref=e85] [cursor=pointer]:
+              - generic [ref=e86] [cursor=pointer]:
+                - paragraph [ref=e87] [cursor=pointer]: Premium
+                - radio [ref=e89]
+              - paragraph [ref=e91] [cursor=pointer]:
+                - text: $ 299.99/
+                - generic [ref=e92] [cursor=pointer]: "*Billed anually"
+          - generic [ref=e93]:
+            - img [ref=e95]
+            - paragraph [ref=e96]: Your information is safe with us.
+        - button [ref=e98] [cursor=pointer]: Continue
+  - generic [ref=e99]:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+  - dialog [ref=e103]:
+    - button [ref=e104] [cursor=pointer]:
+      - img [ref=e105] [cursor=pointer]
+    - banner [ref=e108]: Payment
+    - separator [ref=e109]
+    - iframe [ref=e118]:
+      - generic [ref=f1e7]:
+        - tablist "Payment Methods" [ref=f1e8]:
+          - tab "Card" [selected] [ref=f1e9]:
+            - generic [ref=f1e12]: Card
+          - tab "Cash App Pay" [ref=f1e13] [cursor=pointer]:
+            - generic [ref=f1e15] [cursor=pointer]: Cash App Pay
+        - tabpanel "Card" [ref=f1e16]:
+          - generic [ref=f1e19]:
+            - generic [ref=f1e20]:
+              - button "Secure, fast checkout with Link" [ref=f1e26] [cursor=pointer]:
+                - img [ref=f1e27] [cursor=pointer]
+                - generic [ref=f1e29] [cursor=pointer]: Secure, fast checkout with Link
+              - generic [ref=f1e31]:
+                - generic [ref=f1e33]:
+                  - generic [ref=f1e34]: Card number
+                  - generic [ref=f1e36]:
+                    - textbox "Card number" [ref=f1e38]
+                    - generic:
+                      - option "Select card brand (optional)" [disabled] [selected]
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Supported cards include Visa, Mastercard, American Express, Diners Club, Discover, and JCB.
+                - generic [ref=f1e40]:
+                  - generic [ref=f1e41]:
+                    - text: Expiration date
+                    - generic [ref=f1e42]: MM / YY
+                  - textbox "Expiration date MM / YY" [ref=f1e46]
+                - generic [ref=f1e48]:
+                  - generic [ref=f1e49]: Security code
+                  - generic [ref=f1e51]:
+                    - textbox "Security code" [ref=f1e53]
+                    - generic:
+                      - paragraph: 3-digit code on back of card
+                      - generic:
+                        - img "3-digit code on back of card"
+              - generic [ref=f1e56]:
+                - generic [ref=f1e57]: Country
+                - combobox "Country" [ref=f1e60] [cursor=pointer]:
+                  - option "Select" [disabled]
+                  - option "Afghanistan"
+                  - option "Åland Islands"
+                  - option "Albania"
+                  - option "Algeria"
+                  - option "Andorra"
+                  - option "Angola"
+                  - option "Anguilla"
+                  - option "Antarctica"
+                  - option "Antigua & Barbuda"
+                  - option "Argentina"
+                  - option "Armenia"
+                  - option "Aruba"
+                  - option "Ascension Island"
+                  - option "Australia"
+                  - option "Austria"
+                  - option "Azerbaijan"
+                  - option "Bahamas"
+                  - option "Bahrain"
+                  - option "Bangladesh"
+                  - option "Barbados"
+                  - option "Belarus"
+                  - option "Belgium"
+                  - option "Belize"
+                  - option "Benin"
+                  - option "Bermuda"
+                  - option "Bhutan"
+                  - option "Bolivia"
+                  - option "Bosnia & Herzegovina"
+                  - option "Botswana"
+                  - option "Bouvet Island"
+                  - option "Brazil"
+                  - option "British Indian Ocean Territory"
+                  - option "British Virgin Islands"
+                  - option "Brunei"
+                  - option "Bulgaria"
+                  - option "Burkina Faso"
+                  - option "Burundi"
+                  - option "Cambodia"
+                  - option "Cameroon"
+                  - option "Canada"
+                  - option "Cape Verde"
+                  - option "Caribbean Netherlands"
+                  - option "Cayman Islands"
+                  - option "Central African Republic"
+                  - option "Chad"
+                  - option "Chile"
+                  - option "China"
+                  - option "Colombia"
+                  - option "Comoros"
+                  - option "Congo - Brazzaville"
+                  - option "Congo - Kinshasa"
+                  - option "Cook Islands"
+                  - option "Costa Rica"
+                  - option "Côte d’Ivoire"
+                  - option "Croatia"
+                  - option "Curaçao"
+                  - option "Cyprus"
+                  - option "Czechia"
+                  - option "Denmark"
+                  - option "Djibouti"
+                  - option "Dominica"
+                  - option "Dominican Republic"
+                  - option "Ecuador"
+                  - option "Egypt"
+                  - option "El Salvador"
+                  - option "Equatorial Guinea"
+                  - option "Eritrea"
+                  - option "Estonia"
+                  - option "Eswatini"
+                  - option "Ethiopia"
+                  - option "Falkland Islands"
+                  - option "Faroe Islands"
+                  - option "Fiji"
+                  - option "Finland"
+                  - option "France"
+                  - option "French Guiana"
+                  - option "French Polynesia"
+                  - option "French Southern Territories"
+                  - option "Gabon"
+                  - option "Gambia"
+                  - option "Georgia"
+                  - option "Germany"
+                  - option "Ghana"
+                  - option "Gibraltar"
+                  - option "Greece"
+                  - option "Greenland"
+                  - option "Grenada"
+                  - option "Guadeloupe"
+                  - option "Guam"
+                  - option "Guatemala"
+                  - option "Guernsey"
+                  - option "Guinea"
+                  - option "Guinea-Bissau"
+                  - option "Guyana"
+                  - option "Haiti"
+                  - option "Honduras"
+                  - option "Hong Kong SAR China"
+                  - option "Hungary"
+                  - option "Iceland"
+                  - option "India" [selected]
+                  - option "Indonesia"
+                  - option "Iraq"
+                  - option "Ireland"
+                  - option "Isle of Man"
+                  - option "Israel"
+                  - option "Italy"
+                  - option "Jamaica"
+                  - option "Japan"
+                  - option "Jersey"
+                  - option "Jordan"
+                  - option "Kazakhstan"
+                  - option "Kenya"
+                  - option "Kiribati"
+                  - option "Kosovo"
+                  - option "Kuwait"
+                  - option "Kyrgyzstan"
+                  - option "Laos"
+                  - option "Latvia"
+                  - option "Lebanon"
+                  - option "Lesotho"
+                  - option "Liberia"
+                  - option "Libya"
+                  - option "Liechtenstein"
+                  - option "Lithuania"
+                  - option "Luxembourg"
+                  - option "Macao SAR China"
+                  - option "Madagascar"
+                  - option "Malawi"
+                  - option "Malaysia"
+                  - option "Maldives"
+                  - option "Mali"
+                  - option "Malta"
+                  - option "Martinique"
+                  - option "Mauritania"
+                  - option "Mauritius"
+                  - option "Mayotte"
+                  - option "Mexico"
+                  - option "Moldova"
+                  - option "Monaco"
+                  - option "Mongolia"
+                  - option "Montenegro"
+                  - option "Montserrat"
+                  - option "Morocco"
+                  - option "Mozambique"
+                  - option "Myanmar (Burma)"
+                  - option "Namibia"
+                  - option "Nauru"
+                  - option "Nepal"
+                  - option "Netherlands"
+                  - option "New Caledonia"
+                  - option "New Zealand"
+                  - option "Nicaragua"
+                  - option "Niger"
+                  - option "Nigeria"
+                  - option "Niue"
+                  - option "North Macedonia"
+                  - option "Norway"
+                  - option "Oman"
+                  - option "Pakistan"
+                  - option "Palestinian Territories"
+                  - option "Panama"
+                  - option "Papua New Guinea"
+                  - option "Paraguay"
+                  - option "Peru"
+                  - option "Philippines"
+                  - option "Pitcairn Islands"
+                  - option "Poland"
+                  - option "Portugal"
+                  - option "Puerto Rico"
+                  - option "Qatar"
+                  - option "Réunion"
+                  - option "Romania"
+                  - option "Russia"
+                  - option "Rwanda"
+                  - option "Samoa"
+                  - option "San Marino"
+                  - option "São Tomé & Príncipe"
+                  - option "Saudi Arabia"
+                  - option "Senegal"
+                  - option "Serbia"
+                  - option "Seychelles"
+                  - option "Sierra Leone"
+                  - option "Singapore"
+                  - option "Sint Maarten"
+                  - option "Slovakia"
+                  - option "Slovenia"
+                  - option "Solomon Islands"
+                  - option "Somalia"
+                  - option "South Africa"
+                  - option "South Georgia & South Sandwich Islands"
+                  - option "South Korea"
+                  - option "South Sudan"
+                  - option "Spain"
+                  - option "Sri Lanka"
+                  - option "St. Barthélemy"
+                  - option "St. Helena"
+                  - option "St. Kitts & Nevis"
+                  - option "St. Lucia"
+                  - option "St. Martin"
+                  - option "St. Pierre & Miquelon"
+                  - option "St. Vincent & Grenadines"
+                  - option "Sudan"
+                  - option "Suriname"
+                  - option "Svalbard & Jan Mayen"
+                  - option "Sweden"
+                  - option "Switzerland"
+                  - option "Taiwan"
+                  - option "Tajikistan"
+                  - option "Tanzania"
+                  - option "Thailand"
+                  - option "Timor-Leste"
+                  - option "Togo"
+                  - option "Tokelau"
+                  - option "Tonga"
+                  - option "Trinidad & Tobago"
+                  - option "Tristan da Cunha"
+                  - option "Tunisia"
+                  - option "Türkiye"
+                  - option "Turkmenistan"
+                  - option "Turks & Caicos Islands"
+                  - option "Tuvalu"
+                  - option "Uganda"
+                  - option "Ukraine"
+                  - option "United Arab Emirates"
+                  - option "United Kingdom"
+                  - option "United States"
+                  - option "Uruguay"
+                  - option "Uzbekistan"
+                  - option "Vanuatu"
+                  - option "Vatican City"
+                  - option "Venezuela"
+                  - option "Vietnam"
+                  - option "Wallis & Futuna"
+                  - option "Western Sahara"
+                  - option "Yemen"
+                  - option "Zambia"
+                  - option "Zimbabwe"
+            - button
+    - contentinfo [ref=e119]:
+      - button [ref=e121] [cursor=pointer]: Pay
+  - dialog [ref=e125]:
+    - button [active] [ref=e126] [cursor=pointer]:
+      - img [ref=e127] [cursor=pointer]
+    - banner [ref=e130]: Payment
+    - separator [ref=e131]
+    - iframe [ref=e140]:
+      - generic [ref=f2e7]:
+        - tablist "Payment Methods" [ref=f2e8]:
+          - tab "Card" [selected] [ref=f2e9]:
+            - generic [ref=f2e12]: Card
+          - tab "Cash App Pay" [ref=f2e13] [cursor=pointer]:
+            - generic [ref=f2e15] [cursor=pointer]: Cash App Pay
+        - tabpanel "Card" [ref=f2e16]:
+          - generic [ref=f2e19]:
+            - generic [ref=f2e20]:
+              - button "Secure, fast checkout with Link" [ref=f2e26] [cursor=pointer]:
+                - img [ref=f2e27] [cursor=pointer]
+                - generic [ref=f2e29] [cursor=pointer]: Secure, fast checkout with Link
+              - generic [ref=f2e31]:
+                - generic [ref=f2e33]:
+                  - generic [ref=f2e34]: Card number
+                  - generic [ref=f2e36]:
+                    - textbox "Card number" [ref=f2e38]
+                    - generic:
+                      - option "Select card brand (optional)" [disabled] [selected]
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Supported cards include Visa, Mastercard, American Express, Diners Club, Discover, and JCB.
+                - generic [ref=f2e40]:
+                  - generic [ref=f2e41]:
+                    - text: Expiration date
+                    - generic [ref=f2e42]: MM / YY
+                  - textbox "Expiration date MM / YY" [ref=f2e46]
+                - generic [ref=f2e48]:
+                  - generic [ref=f2e49]: Security code
+                  - generic [ref=f2e51]:
+                    - textbox "Security code" [ref=f2e53]
+                    - generic:
+                      - paragraph: 3-digit code on back of card
+                      - generic:
+                        - img "3-digit code on back of card"
+              - generic [ref=f2e56]:
+                - generic [ref=f2e57]: Country
+                - combobox "Country" [ref=f2e60] [cursor=pointer]:
+                  - option "Select" [disabled]
+                  - option "Afghanistan"
+                  - option "Åland Islands"
+                  - option "Albania"
+                  - option "Algeria"
+                  - option "Andorra"
+                  - option "Angola"
+                  - option "Anguilla"
+                  - option "Antarctica"
+                  - option "Antigua & Barbuda"
+                  - option "Argentina"
+                  - option "Armenia"
+                  - option "Aruba"
+                  - option "Ascension Island"
+                  - option "Australia"
+                  - option "Austria"
+                  - option "Azerbaijan"
+                  - option "Bahamas"
+                  - option "Bahrain"
+                  - option "Bangladesh"
+                  - option "Barbados"
+                  - option "Belarus"
+                  - option "Belgium"
+                  - option "Belize"
+                  - option "Benin"
+                  - option "Bermuda"
+                  - option "Bhutan"
+                  - option "Bolivia"
+                  - option "Bosnia & Herzegovina"
+                  - option "Botswana"
+                  - option "Bouvet Island"
+                  - option "Brazil"
+                  - option "British Indian Ocean Territory"
+                  - option "British Virgin Islands"
+                  - option "Brunei"
+                  - option "Bulgaria"
+                  - option "Burkina Faso"
+                  - option "Burundi"
+                  - option "Cambodia"
+                  - option "Cameroon"
+                  - option "Canada"
+                  - option "Cape Verde"
+                  - option "Caribbean Netherlands"
+                  - option "Cayman Islands"
+                  - option "Central African Republic"
+                  - option "Chad"
+                  - option "Chile"
+                  - option "China"
+                  - option "Colombia"
+                  - option "Comoros"
+                  - option "Congo - Brazzaville"
+                  - option "Congo - Kinshasa"
+                  - option "Cook Islands"
+                  - option "Costa Rica"
+                  - option "Côte d’Ivoire"
+                  - option "Croatia"
+                  - option "Curaçao"
+                  - option "Cyprus"
+                  - option "Czechia"
+                  - option "Denmark"
+                  - option "Djibouti"
+                  - option "Dominica"
+                  - option "Dominican Republic"
+                  - option "Ecuador"
+                  - option "Egypt"
+                  - option "El Salvador"
+                  - option "Equatorial Guinea"
+                  - option "Eritrea"
+                  - option "Estonia"
+                  - option "Eswatini"
+                  - option "Ethiopia"
+                  - option "Falkland Islands"
+                  - option "Faroe Islands"
+                  - option "Fiji"
+                  - option "Finland"
+                  - option "France"
+                  - option "French Guiana"
+                  - option "French Polynesia"
+                  - option "French Southern Territories"
+                  - option "Gabon"
+                  - option "Gambia"
+                  - option "Georgia"
+                  - option "Germany"
+                  - option "Ghana"
+                  - option "Gibraltar"
+                  - option "Greece"
+                  - option "Greenland"
+                  - option "Grenada"
+                  - option "Guadeloupe"
+                  - option "Guam"
+                  - option "Guatemala"
+                  - option "Guernsey"
+                  - option "Guinea"
+                  - option "Guinea-Bissau"
+                  - option "Guyana"
+                  - option "Haiti"
+                  - option "Honduras"
+                  - option "Hong Kong SAR China"
+                  - option "Hungary"
+                  - option "Iceland"
+                  - option "India" [selected]
+                  - option "Indonesia"
+                  - option "Iraq"
+                  - option "Ireland"
+                  - option "Isle of Man"
+                  - option "Israel"
+                  - option "Italy"
+                  - option "Jamaica"
+                  - option "Japan"
+                  - option "Jersey"
+                  - option "Jordan"
+                  - option "Kazakhstan"
+                  - option "Kenya"
+                  - option "Kiribati"
+                  - option "Kosovo"
+                  - option "Kuwait"
+                  - option "Kyrgyzstan"
+                  - option "Laos"
+                  - option "Latvia"
+                  - option "Lebanon"
+                  - option "Lesotho"
+                  - option "Liberia"
+                  - option "Libya"
+                  - option "Liechtenstein"
+                  - option "Lithuania"
+                  - option "Luxembourg"
+                  - option "Macao SAR China"
+                  - option "Madagascar"
+                  - option "Malawi"
+                  - option "Malaysia"
+                  - option "Maldives"
+                  - option "Mali"
+                  - option "Malta"
+                  - option "Martinique"
+                  - option "Mauritania"
+                  - option "Mauritius"
+                  - option "Mayotte"
+                  - option "Mexico"
+                  - option "Moldova"
+                  - option "Monaco"
+                  - option "Mongolia"
+                  - option "Montenegro"
+                  - option "Montserrat"
+                  - option "Morocco"
+                  - option "Mozambique"
+                  - option "Myanmar (Burma)"
+                  - option "Namibia"
+                  - option "Nauru"
+                  - option "Nepal"
+                  - option "Netherlands"
+                  - option "New Caledonia"
+                  - option "New Zealand"
+                  - option "Nicaragua"
+                  - option "Niger"
+                  - option "Nigeria"
+                  - option "Niue"
+                  - option "North Macedonia"
+                  - option "Norway"
+                  - option "Oman"
+                  - option "Pakistan"
+                  - option "Palestinian Territories"
+                  - option "Panama"
+                  - option "Papua New Guinea"
+                  - option "Paraguay"
+                  - option "Peru"
+                  - option "Philippines"
+                  - option "Pitcairn Islands"
+                  - option "Poland"
+                  - option "Portugal"
+                  - option "Puerto Rico"
+                  - option "Qatar"
+                  - option "Réunion"
+                  - option "Romania"
+                  - option "Russia"
+                  - option "Rwanda"
+                  - option "Samoa"
+                  - option "San Marino"
+                  - option "São Tomé & Príncipe"
+                  - option "Saudi Arabia"
+                  - option "Senegal"
+                  - option "Serbia"
+                  - option "Seychelles"
+                  - option "Sierra Leone"
+                  - option "Singapore"
+                  - option "Sint Maarten"
+                  - option "Slovakia"
+                  - option "Slovenia"
+                  - option "Solomon Islands"
+                  - option "Somalia"
+                  - option "South Africa"
+                  - option "South Georgia & South Sandwich Islands"
+                  - option "South Korea"
+                  - option "South Sudan"
+                  - option "Spain"
+                  - option "Sri Lanka"
+                  - option "St. Barthélemy"
+                  - option "St. Helena"
+                  - option "St. Kitts & Nevis"
+                  - option "St. Lucia"
+                  - option "St. Martin"
+                  - option "St. Pierre & Miquelon"
+                  - option "St. Vincent & Grenadines"
+                  - option "Sudan"
+                  - option "Suriname"
+                  - option "Svalbard & Jan Mayen"
+                  - option "Sweden"
+                  - option "Switzerland"
+                  - option "Taiwan"
+                  - option "Tajikistan"
+                  - option "Tanzania"
+                  - option "Thailand"
+                  - option "Timor-Leste"
+                  - option "Togo"
+                  - option "Tokelau"
+                  - option "Tonga"
+                  - option "Trinidad & Tobago"
+                  - option "Tristan da Cunha"
+                  - option "Tunisia"
+                  - option "Türkiye"
+                  - option "Turkmenistan"
+                  - option "Turks & Caicos Islands"
+                  - option "Tuvalu"
+                  - option "Uganda"
+                  - option "Ukraine"
+                  - option "United Arab Emirates"
+                  - option "United Kingdom"
+                  - option "United States"
+                  - option "Uruguay"
+                  - option "Uzbekistan"
+                  - option "Vanuatu"
+                  - option "Vatican City"
+                  - option "Venezuela"
+                  - option "Vietnam"
+                  - option "Wallis & Futuna"
+                  - option "Western Sahara"
+                  - option "Yemen"
+                  - option "Zambia"
+                  - option "Zimbabwe"
+            - button
+    - contentinfo [ref=e141]:
+      - button [ref=e143] [cursor=pointer]: Pay
+```

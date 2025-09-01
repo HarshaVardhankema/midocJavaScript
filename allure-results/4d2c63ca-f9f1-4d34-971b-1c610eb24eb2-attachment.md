@@ -1,0 +1,215 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - navigation [ref=e6]:
+        - img "Logo" [ref=e8] [cursor=pointer]
+        - generic [ref=e9]:
+          - link "Home Home" [ref=e10] [cursor=pointer]:
+            - /url: /home
+            - img "Home" [ref=e11] [cursor=pointer]
+            - generic [ref=e12] [cursor=pointer]: Home
+          - link "My Health My Health" [ref=e13] [cursor=pointer]:
+            - /url: /myhealth
+            - img "My Health" [ref=e14] [cursor=pointer]
+            - generic [ref=e15] [cursor=pointer]: My Health
+          - link "Appointments Appointments" [ref=e16] [cursor=pointer]:
+            - /url: /appointments
+            - img "Appointments" [ref=e17] [cursor=pointer]
+            - generic [ref=e18] [cursor=pointer]: Appointments
+          - link "Chat Chat" [ref=e19] [cursor=pointer]:
+            - /url: /chat
+            - img "Chat" [ref=e20] [cursor=pointer]
+            - generic [ref=e21] [cursor=pointer]: Chat
+          - link "Profile Profile" [ref=e22] [cursor=pointer]:
+            - /url: /profile
+            - img "Profile" [ref=e23] [cursor=pointer]
+            - generic [ref=e24] [cursor=pointer]: Profile
+        - generic [ref=e26]:
+          - button "Please select location" [ref=e27] [cursor=pointer]:
+            - img [ref=e28] [cursor=pointer]
+            - generic [ref=e29] [cursor=pointer]: Please select location
+            - img [ref=e30] [cursor=pointer]
+          - button [ref=e31] [cursor=pointer]:
+            - img [ref=e32] [cursor=pointer]
+          - button "Olura Jenson" [ref=e33] [cursor=pointer]:
+            - button "Olura Jenson" [ref=e34] [cursor=pointer]:
+              - generic:
+                - generic:
+                  - img
+                  - paragraph: Olura Jenson
+      - navigation [ref=e35]:
+        - button "High Lander" [ref=e37] [cursor=pointer]:
+          - img [ref=e38] [cursor=pointer]
+          - heading "High Lander" [level=1] [ref=e39] [cursor=pointer]
+        - generic [ref=e40]:
+          - heading [level=1]
+    - generic [ref=e42]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - img [ref=e53]
+              - generic [ref=e54]:
+                - paragraph [ref=e55]: Cardiology
+                - paragraph [ref=e56]: High Lander
+                - paragraph [ref=e57]: BAMS
+            - generic [ref=e58]:
+              - generic [ref=e59]:
+                - img [ref=e60]
+                - paragraph [ref=e61]: $50.00
+              - generic [ref=e63]:
+                - img [ref=e64]
+                - paragraph [ref=e65]: 4 +yrs
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - heading "QUALIFICATION" [level=2] [ref=e70]
+              - img [ref=e72]
+            - paragraph [ref=e74]: BAMS
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - heading "services & procedures" [level=2] [ref=e79]
+              - img [ref=e81]
+            - generic [ref=e86]:
+              - img [ref=e87]
+              - paragraph [ref=e88]: General Health Check-ups
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - heading "Hospital details" [level=2] [ref=e93]
+              - img [ref=e95]
+            - generic [ref=e97]: No data
+          - paragraph [ref=e98]:
+            - strong [ref=e99]: "Refund Policy:"
+            - text: In the rare event of dissatisfaction with a consultation, please contact our support team within 48 hours for a refund.
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: Book appointment
+            - paragraph [ref=e104]: Select a preferred date
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - generic [ref=e107]:
+                - button [ref=e108] [cursor=pointer]
+                - generic [ref=e110]: August 2025
+                - button [ref=e111] [cursor=pointer]
+              - generic [ref=e114]:
+                - generic [ref=e115]:
+                  - generic [ref=e116]: Sun
+                  - generic [ref=e117]: Mon
+                  - generic [ref=e118]: Tue
+                  - generic [ref=e119]: Wed
+                  - generic [ref=e120]: Thu
+                  - generic [ref=e121]: Fri
+                  - generic [ref=e122]: Sat
+                - generic [ref=e123]:
+                  - button "27":
+                    - generic:
+                      - generic: "27"
+                  - button "28":
+                    - generic:
+                      - generic: "28"
+                  - button "29":
+                    - generic:
+                      - generic: "29"
+                  - button "30":
+                    - generic:
+                      - generic: "30"
+                  - button "31":
+                    - generic:
+                      - generic: "31"
+                  - button "1" [ref=e124]:
+                    - generic [ref=e126]: "1"
+                  - button "2" [ref=e127]:
+                    - generic [ref=e129]: "2"
+                  - button "3" [ref=e130]:
+                    - generic [ref=e132]: "3"
+                  - button "4" [ref=e133]:
+                    - generic [ref=e135]: "4"
+                  - button "5" [ref=e136]:
+                    - generic [ref=e138]: "5"
+                  - button "6" [ref=e139]:
+                    - generic [ref=e141]: "6"
+                  - button "7" [ref=e142]:
+                    - generic [ref=e144]: "7"
+                  - button "8" [ref=e145]:
+                    - generic [ref=e147]: "8"
+                  - button "9" [ref=e148]:
+                    - generic [ref=e150]: "9"
+                  - button "10" [ref=e151]:
+                    - generic [ref=e153]: "10"
+                  - button "11" [ref=e154]:
+                    - generic [ref=e156]: "11"
+                  - button "12" [ref=e157]:
+                    - generic [ref=e159]: "12"
+                  - button "13" [ref=e160]:
+                    - generic [ref=e162]: "13"
+                  - button "14" [ref=e163]:
+                    - generic [ref=e165]: "14"
+                  - button "15" [ref=e166]:
+                    - generic [ref=e168]: "15"
+                  - button "16" [ref=e169]:
+                    - generic [ref=e171]: "16"
+                  - button "17" [ref=e172]:
+                    - generic [ref=e174]: "17"
+                  - button "18" [ref=e175]:
+                    - generic [ref=e177]: "18"
+                  - button "19" [ref=e178]:
+                    - generic [ref=e180]: "19"
+                  - button "20" [ref=e181]:
+                    - generic [ref=e183]: "20"
+                  - button "21" [ref=e184]:
+                    - generic [ref=e186]: "21"
+                  - button "22" [ref=e187]:
+                    - generic [ref=e189]: "22"
+                  - button "23" [ref=e190]:
+                    - generic [ref=e192]: "23"
+                  - button "24" [ref=e193]:
+                    - generic [ref=e195]: "24"
+                  - button "25" [ref=e196]:
+                    - generic [ref=e198]: "25"
+                  - button "26" [ref=e199]:
+                    - generic [ref=e201]: "26"
+                  - button "27" [ref=e202]:
+                    - generic [ref=e204]: "27"
+                  - button "28" [ref=e205]:
+                    - generic [ref=e207]: "28"
+                  - button "29" [ref=e208]:
+                    - generic [ref=e210]: "29"
+                  - button "30" [ref=e211] [cursor=pointer]:
+                    - generic [ref=e213] [cursor=pointer]: "30"
+                  - button "31" [ref=e214] [cursor=pointer]:
+                    - generic [ref=e216] [cursor=pointer]: "31"
+                  - button "1":
+                    - generic:
+                      - generic: "1"
+                  - button "2":
+                    - generic:
+                      - generic: "2"
+                  - button "3":
+                    - generic:
+                      - generic: "3"
+                  - button "4":
+                    - generic:
+                      - generic: "4"
+                  - button "5":
+                    - generic:
+                      - generic: "5"
+                  - button "6":
+                    - generic:
+                      - generic: "6"
+            - button "Continue" [ref=e217] [cursor=pointer]
+      - contentinfo [ref=e218]:
+        - generic [ref=e219]:
+          - paragraph [ref=e220]: © 2025 Midoc, Inc.
+          - generic [ref=e221]:
+            - paragraph [ref=e222]: A PRODUCT OF
+            - img [ref=e223]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

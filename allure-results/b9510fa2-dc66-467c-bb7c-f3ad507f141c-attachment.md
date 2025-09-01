@@ -1,0 +1,185 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e6]:
+    - generic [ref=e8]:
+      - img [ref=e9]
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - link "Dashboard" [ref=e12] [cursor=pointer]:
+            - /url: /home
+            - generic [ref=e13] [cursor=pointer]:
+              - img [ref=e14] [cursor=pointer]
+              - paragraph [ref=e15] [cursor=pointer]: Dashboard
+          - link "Visits" [ref=e16] [cursor=pointer]:
+            - /url: /visits
+            - generic [ref=e17] [cursor=pointer]:
+              - img [ref=e18] [cursor=pointer]
+              - paragraph [ref=e19] [cursor=pointer]: Visits
+          - link "Messages" [ref=e20] [cursor=pointer]:
+            - /url: /messages
+            - generic [ref=e21] [cursor=pointer]:
+              - img [ref=e22] [cursor=pointer]
+              - paragraph [ref=e23] [cursor=pointer]: Messages
+          - link "Patients" [ref=e24] [cursor=pointer]:
+            - /url: /patients
+            - generic [ref=e25] [cursor=pointer]:
+              - img [ref=e26] [cursor=pointer]
+              - paragraph [ref=e27] [cursor=pointer]: Patients
+          - link "IPD Patients" [ref=e28] [cursor=pointer]:
+            - /url: /ipdpatients
+            - generic [ref=e29] [cursor=pointer]:
+              - img [ref=e30] [cursor=pointer]
+              - paragraph [ref=e31] [cursor=pointer]: IPD Patients
+          - link "Orders" [ref=e32] [cursor=pointer]:
+            - /url: /prescriptions
+            - generic [ref=e33] [cursor=pointer]:
+              - img [ref=e34] [cursor=pointer]
+              - paragraph [ref=e35] [cursor=pointer]: Orders
+          - link "Medicines" [ref=e36] [cursor=pointer]:
+            - /url: /medicines
+            - generic [ref=e37] [cursor=pointer]:
+              - img [ref=e38] [cursor=pointer]
+              - paragraph [ref=e39] [cursor=pointer]: Medicines
+          - link "Reports" [ref=e40] [cursor=pointer]:
+            - /url: /reports
+            - generic [ref=e41] [cursor=pointer]:
+              - img [ref=e42] [cursor=pointer]
+              - paragraph [ref=e43] [cursor=pointer]: Reports
+          - link "Notifications" [ref=e44] [cursor=pointer]:
+            - /url: /notifications
+            - generic [ref=e45] [cursor=pointer]:
+              - img [ref=e46] [cursor=pointer]
+              - paragraph [ref=e47] [cursor=pointer]: Notifications
+          - generic [ref=e48] [cursor=pointer]:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - paragraph: Apps
+        - generic [ref=e49]:
+          - generic [ref=e50] [cursor=pointer]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: /doctorprofile
+                  - generic:
+                    - img
+          - menu [active] [ref=e52]:
+            - menuitem "Leo Messi" [ref=e53] [cursor=pointer]:
+              - img [ref=e55] [cursor=pointer]
+              - paragraph [ref=e56] [cursor=pointer]: Leo Messi
+            - separator [ref=e57]
+            - menuitem "Zen Hospital" [ref=e58] [cursor=pointer]:
+              - generic [ref=e59] [cursor=pointer]:
+                - paragraph [ref=e60] [cursor=pointer]: Zen Hospital
+                - img [ref=e62] [cursor=pointer]
+    - generic [ref=e63]:
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - img [ref=e68]
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Good afternoon, Leo Messi
+            - paragraph [ref=e71]:
+              - text: You have
+              - strong [ref=e72]: 0 visits
+              - text: scheduled today.
+          - generic [ref=e74]:
+            - button "Aira - Chat" [ref=e78] [cursor=pointer]:
+              - img [ref=e79] [cursor=pointer]
+              - paragraph [ref=e81] [cursor=pointer]: Aira - Chat
+            - generic [ref=e82]:
+              - img [ref=e83]
+              - paragraph [ref=e84]: Super User
+          - generic [ref=e85] [cursor=pointer]:
+            - img [ref=e86] [cursor=pointer]
+            - paragraph [ref=e87] [cursor=pointer]: My website
+          - button [ref=e88] [cursor=pointer]:
+            - checkbox [ref=e90]
+        - separator [ref=e93]
+      - generic [ref=e94]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - link "total revenue $0.00 100% compared to last month" [ref=e98] [cursor=pointer]:
+              - /url: /totalrevenue
+              - generic [ref=e99] [cursor=pointer]:
+                - paragraph [ref=e101] [cursor=pointer]: total revenue
+                - generic [ref=e102] [cursor=pointer]:
+                  - paragraph [ref=e103] [cursor=pointer]: $0.00
+                  - generic [ref=e104] [cursor=pointer]:
+                    - paragraph [ref=e105] [cursor=pointer]: 100%
+                    - paragraph [ref=e106] [cursor=pointer]: compared to last month
+            - generic:
+              - paragraph
+          - generic [ref=e107]:
+            - link "Total visit hours 0 hrs 100% compared to last month" [ref=e108] [cursor=pointer]:
+              - /url: /totalrevenue
+              - generic [ref=e109] [cursor=pointer]:
+                - paragraph [ref=e111] [cursor=pointer]: Total visit hours
+                - generic [ref=e112] [cursor=pointer]:
+                  - paragraph [ref=e113] [cursor=pointer]: 0 hrs
+                  - generic [ref=e114] [cursor=pointer]:
+                    - paragraph [ref=e115] [cursor=pointer]: 100%
+                    - paragraph [ref=e116] [cursor=pointer]: compared to last month
+            - generic:
+              - paragraph
+          - generic [ref=e117]:
+            - generic [ref=e118]:
+              - paragraph [ref=e120]: Total visits
+              - generic [ref=e121]:
+                - paragraph [ref=e122]: "0"
+                - generic [ref=e123]:
+                  - paragraph [ref=e124]: 100%
+                  - paragraph [ref=e125]: compared to last month
+            - generic:
+              - paragraph
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - table [ref=e129]:
+              - rowgroup [ref=e130]:
+                - row "Patient Latest Visit Repeat Rate Total Revenue Total Visits Actions" [ref=e131]:
+                  - cell "Patient" [ref=e132]
+                  - cell "Latest Visit" [ref=e133]
+                  - cell "Repeat Rate" [ref=e134]
+                  - cell "Total Revenue" [ref=e135]
+                  - cell "Total Visits" [ref=e136]
+                  - cell "Actions" [ref=e137]
+              - rowgroup [ref=e138]:
+                - row "No data available..." [ref=e139]:
+                  - cell "No data available..." [ref=e140]
+            - generic [ref=e142]:
+              - generic [ref=e143]:
+                - paragraph [ref=e144]: Boost your visibility
+                - paragraph [ref=e145]:
+                  - text: Share Your Expertise, Expand Your Reach,
+                  - text: and Attract More Patients.
+              - button "Share badge" [ref=e147] [cursor=pointer]:
+                - paragraph [ref=e148] [cursor=pointer]: Share badge
+            - generic [ref=e149]:
+              - paragraph [ref=e150]: A PRODUCT OF
+              - img [ref=e151]
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - heading "Quick Links" [level=2] [ref=e154]
+              - generic [ref=e155]:
+                - link "Networked Care" [ref=e157] [cursor=pointer]:
+                  - /url: /branches
+                  - text: Networked Care
+                - link "New visit" [ref=e160] [cursor=pointer]:
+                  - /url: "#"
+                  - text: New visit
+                - link "Discharge Summary Notes" [ref=e163] [cursor=pointer]:
+                  - /url: /dischargesummary
+                  - text: Discharge Summary Notes
+            - generic [ref=e165]:
+              - heading "Activity" [level=2] [ref=e166]
+              - paragraph [ref=e170]: No records.
+  - generic [ref=e171]:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

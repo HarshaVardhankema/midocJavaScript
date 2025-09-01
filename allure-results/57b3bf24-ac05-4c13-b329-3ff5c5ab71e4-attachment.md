@@ -1,0 +1,189 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - navigation [ref=e6]:
+        - img "Logo" [ref=e8] [cursor=pointer]
+        - generic [ref=e9]:
+          - link "Home Home" [ref=e10] [cursor=pointer]:
+            - /url: /home
+            - img "Home" [ref=e11] [cursor=pointer]
+            - generic [ref=e12] [cursor=pointer]: Home
+          - link "My Health My Health" [ref=e13] [cursor=pointer]:
+            - /url: /myhealth
+            - img "My Health" [ref=e14] [cursor=pointer]
+            - generic [ref=e15] [cursor=pointer]: My Health
+          - link "Appointments Appointments" [ref=e16] [cursor=pointer]:
+            - /url: /appointments
+            - img "Appointments" [ref=e17] [cursor=pointer]
+            - generic [ref=e18] [cursor=pointer]: Appointments
+          - link "Chat Chat" [ref=e19] [cursor=pointer]:
+            - /url: /chat
+            - img "Chat" [ref=e20] [cursor=pointer]
+            - generic [ref=e21] [cursor=pointer]: Chat
+          - link "Profile Profile" [ref=e22] [cursor=pointer]:
+            - /url: /profile
+            - img "Profile" [ref=e23] [cursor=pointer]
+            - generic [ref=e24] [cursor=pointer]: Profile
+        - generic [ref=e26]:
+          - button "Please select location" [ref=e27] [cursor=pointer]:
+            - img [ref=e28] [cursor=pointer]
+            - generic [ref=e29] [cursor=pointer]: Please select location
+            - img [ref=e30] [cursor=pointer]
+          - button [ref=e31] [cursor=pointer]:
+            - img [ref=e32] [cursor=pointer]
+          - button "David Banner" [ref=e33] [cursor=pointer]:
+            - button "David Banner" [ref=e34] [cursor=pointer]:
+              - generic:
+                - generic:
+                  - img
+                  - paragraph: David Banner
+      - button "Ask a Doctor" [ref=e35] [cursor=pointer]:
+        - img [ref=e36] [cursor=pointer]
+        - paragraph [ref=e38] [cursor=pointer]: Ask a Doctor
+      - button "Aira - AI Chat with your AI health guide" [ref=e39] [cursor=pointer]:
+        - img [ref=e40] [cursor=pointer]
+        - generic [ref=e41] [cursor=pointer]:
+          - paragraph [ref=e42] [cursor=pointer]: Aira - AI
+          - paragraph [ref=e43] [cursor=pointer]: Chat with your AI health guide
+    - generic [ref=e44]:
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - paragraph [ref=e49]: Appointments
+            - button "View all" [ref=e51] [cursor=pointer]
+          - generic [ref=e52]:
+            - generic [ref=e54]:
+              - generic [ref=e56]:
+                - generic [ref=e57]:
+                  - generic [ref=e58]:
+                    - img [ref=e60]
+                    - generic [ref=e61]:
+                      - paragraph [ref=e62]: "-"
+                      - paragraph
+                  - paragraph [ref=e63]: Completed
+                - separator [ref=e64]
+                - generic [ref=e65]:
+                  - generic [ref=e66]:
+                    - generic [ref=e67]:
+                      - img [ref=e68]
+                      - paragraph [ref=e69]: 1st Nov, 2023
+                    - generic [ref=e70]:
+                      - img [ref=e71]
+                      - paragraph [ref=e72]: clinical visit
+                  - generic [ref=e73]:
+                    - generic [ref=e74]:
+                      - img [ref=e75]
+                      - paragraph [ref=e76]: 04:50
+                    - generic [ref=e77]:
+                      - img [ref=e78]
+                      - paragraph [ref=e79]: "-"
+              - button "View appointment" [ref=e81] [cursor=pointer]:
+                - generic [ref=e82] [cursor=pointer]: View appointment
+                - img [ref=e84] [cursor=pointer]
+            - generic [ref=e86]:
+              - generic [ref=e88]:
+                - generic [ref=e89]:
+                  - generic [ref=e90]:
+                    - img [ref=e92]
+                    - generic [ref=e93]:
+                      - paragraph [ref=e94]: Cardiology
+                      - paragraph [ref=e95]: Camel salt
+                  - paragraph [ref=e96]: Pending
+                - separator [ref=e97]
+                - generic [ref=e98]:
+                  - generic [ref=e99]:
+                    - generic [ref=e100]:
+                      - img [ref=e101]
+                      - paragraph [ref=e102]: 1st Sep, 2025
+                    - generic [ref=e103]:
+                      - img [ref=e104]
+                      - paragraph [ref=e105]: clinical visit
+                  - generic [ref=e106]:
+                    - generic [ref=e107]:
+                      - img [ref=e108]
+                      - paragraph [ref=e109]: 10:40
+                    - generic [ref=e110]:
+                      - img [ref=e111]
+                      - paragraph [ref=e112]: Zen Hospital
+              - generic [ref=e113]:
+                - button "Let us know more" [ref=e114] [cursor=pointer]:
+                  - generic [ref=e115] [cursor=pointer]: Let us know more
+                  - img [ref=e117] [cursor=pointer]
+                - separator [ref=e118]
+                - button "View appointment" [ref=e119] [cursor=pointer]:
+                  - generic [ref=e120] [cursor=pointer]: View appointment
+                  - img [ref=e122] [cursor=pointer]
+        - generic [ref=e123]:
+          - paragraph [ref=e125]: Top doctors around you
+          - generic [ref=e126]: No data
+        - generic [ref=e127]:
+          - paragraph [ref=e129]: Find a doctor
+          - generic [ref=e130]:
+            - button "Cardiology" [ref=e131] [cursor=pointer]:
+              - img [ref=e132] [cursor=pointer]
+              - paragraph [ref=e133] [cursor=pointer]: Cardiology
+            - button "Dentist" [ref=e134] [cursor=pointer]:
+              - img [ref=e135] [cursor=pointer]
+              - paragraph [ref=e136] [cursor=pointer]: Dentist
+            - button "Endocrinology" [ref=e137] [cursor=pointer]:
+              - img [ref=e138] [cursor=pointer]
+              - paragraph [ref=e139] [cursor=pointer]: Endocrinology
+            - button "Family medicine" [ref=e140] [cursor=pointer]:
+              - img [ref=e141] [cursor=pointer]
+              - paragraph [ref=e142] [cursor=pointer]: Family medicine
+            - button "Gastroenterology" [ref=e143] [cursor=pointer]:
+              - img [ref=e144] [cursor=pointer]
+              - paragraph [ref=e145] [cursor=pointer]: Gastroenterology
+            - button "Gynecology" [ref=e146] [cursor=pointer]:
+              - img [ref=e147] [cursor=pointer]
+              - paragraph [ref=e148] [cursor=pointer]: Gynecology
+            - button "Micro Biology" [ref=e149] [cursor=pointer]:
+              - img [ref=e150] [cursor=pointer]
+              - paragraph [ref=e151] [cursor=pointer]: Micro Biology
+            - button "Nephrology" [ref=e152] [cursor=pointer]:
+              - img [ref=e153] [cursor=pointer]
+              - paragraph [ref=e154] [cursor=pointer]: Nephrology
+            - button "Neurology" [ref=e155] [cursor=pointer]:
+              - img [ref=e156] [cursor=pointer]
+              - paragraph [ref=e157] [cursor=pointer]: Neurology
+            - button "Oncology" [ref=e158] [cursor=pointer]:
+              - img [ref=e159] [cursor=pointer]
+              - paragraph [ref=e160] [cursor=pointer]: Oncology
+            - button "Ophthalmology" [ref=e161] [cursor=pointer]:
+              - img [ref=e162] [cursor=pointer]
+              - paragraph [ref=e163] [cursor=pointer]: Ophthalmology
+            - button "Orthopedics" [ref=e164] [cursor=pointer]:
+              - img [ref=e165] [cursor=pointer]
+              - paragraph [ref=e166] [cursor=pointer]: Orthopedics
+            - button "Pediatrics" [ref=e167] [cursor=pointer]:
+              - img [ref=e168] [cursor=pointer]
+              - paragraph [ref=e169] [cursor=pointer]: Pediatrics
+            - button "Psychiatry" [ref=e170] [cursor=pointer]:
+              - img [ref=e171] [cursor=pointer]
+              - paragraph [ref=e172] [cursor=pointer]: Psychiatry
+            - button "Pulmonology" [ref=e173] [cursor=pointer]:
+              - img [ref=e174] [cursor=pointer]
+              - paragraph [ref=e175] [cursor=pointer]: Pulmonology
+            - button "Surgery" [ref=e176] [cursor=pointer]:
+              - img [ref=e177] [cursor=pointer]
+              - paragraph [ref=e178] [cursor=pointer]: Surgery
+            - button "Other" [ref=e179] [cursor=pointer]:
+              - img [ref=e180] [cursor=pointer]
+              - paragraph [ref=e181] [cursor=pointer]: Other
+      - contentinfo [ref=e182]:
+        - generic [ref=e183]:
+          - paragraph [ref=e184]: © 2025 Midoc, Inc.
+          - generic [ref=e185]:
+            - paragraph [ref=e186]: A PRODUCT OF
+            - img [ref=e187]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

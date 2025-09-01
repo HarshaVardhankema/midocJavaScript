@@ -1,0 +1,85 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e9]:
+        - paragraph [ref=e10]:
+          - text: Signup with us in
+          - text: five simple steps
+        - generic [ref=e11]:
+          - paragraph [ref=e13]: "1"
+          - paragraph [ref=e14]: Personal details
+        - generic [ref=e15]:
+          - paragraph [ref=e17]: "2"
+          - paragraph [ref=e18]: Professional details
+        - generic [ref=e19]:
+          - paragraph [ref=e21]: "3"
+          - paragraph [ref=e22]: Speciality & Diagnose
+        - generic [ref=e23]:
+          - paragraph [ref=e25]: "4"
+          - paragraph [ref=e26]: Upload documents
+        - generic [ref=e27]:
+          - paragraph [ref=e29]: "5"
+          - paragraph [ref=e30]: Subscription plan
+      - paragraph [ref=e32]: © 2025 midoc, Inc.
+    - generic [ref=e33]:
+      - button [ref=e35] [cursor=pointer]:
+        - img [ref=e36] [cursor=pointer]
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - paragraph [ref=e42]:
+            - text: Select your
+            - text: subscription plan
+          - radiogroup [ref=e44]:
+            - generic [ref=e46] [cursor=pointer]:
+              - generic [ref=e47] [cursor=pointer]:
+                - generic [ref=e48] [cursor=pointer]:
+                  - generic [ref=e49] [cursor=pointer]:
+                    - paragraph [ref=e50] [cursor=pointer]: Basic
+                    - radio "Basic $ 0/*Billed anually 1 user 50K AI tokens 30 days website publishing Appointments credits Basic $ 0/*Billed anually 1 user 50K AI tokens 30 days website publishing Appointments credits Basic $ 0/*Billed anually 1 user 50K AI tokens 30 days website publishing Appointments credits Basic $ 0/*Billed anually 1 user 50K AI tokens 30 days website publishing Appointments credits" [checked] [ref=e52]
+                  - paragraph [ref=e54] [cursor=pointer]:
+                    - text: $ 0/
+                    - generic [ref=e55] [cursor=pointer]: "*Billed anually"
+                - separator [ref=e56] [cursor=pointer]
+              - generic [ref=e58] [cursor=pointer]:
+                - generic [ref=e59] [cursor=pointer]:
+                  - img [ref=e60] [cursor=pointer]
+                  - paragraph [ref=e61] [cursor=pointer]: 1 user
+                - generic [ref=e62] [cursor=pointer]:
+                  - img [ref=e63] [cursor=pointer]
+                  - paragraph [ref=e64] [cursor=pointer]: 50K AI tokens
+                - generic [ref=e65] [cursor=pointer]:
+                  - img [ref=e66] [cursor=pointer]
+                  - paragraph [ref=e67] [cursor=pointer]: 30 days website publishing
+                - generic [ref=e68] [cursor=pointer]:
+                  - img [ref=e69] [cursor=pointer]
+                  - paragraph [ref=e70] [cursor=pointer]: Appointments credits
+            - generic [ref=e74] [cursor=pointer]:
+              - generic [ref=e75] [cursor=pointer]:
+                - paragraph [ref=e76] [cursor=pointer]: Standard
+                - radio "Standard $ 133.99/*Billed anually Standard $ 133.99/*Billed anually Standard $ 133.99/*Billed anually Standard $ 133.99/*Billed anually" [ref=e78]
+              - paragraph [ref=e80] [cursor=pointer]:
+                - text: $ 133.99/
+                - generic [ref=e81] [cursor=pointer]: "*Billed anually"
+            - generic [ref=e85] [cursor=pointer]:
+              - generic [ref=e86] [cursor=pointer]:
+                - paragraph [ref=e87] [cursor=pointer]: Premium
+                - radio "Premium $ 299.99/*Billed anually Premium $ 299.99/*Billed anually Premium $ 299.99/*Billed anually Premium $ 299.99/*Billed anually" [ref=e89]
+              - paragraph [ref=e91] [cursor=pointer]:
+                - text: $ 299.99/
+                - generic [ref=e92] [cursor=pointer]: "*Billed anually"
+          - generic [ref=e93]:
+            - img [ref=e95]
+            - paragraph [ref=e96]: Your information is safe with us.
+        - button "Continue" [ref=e98] [cursor=pointer]
+  - generic [ref=e99]:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```

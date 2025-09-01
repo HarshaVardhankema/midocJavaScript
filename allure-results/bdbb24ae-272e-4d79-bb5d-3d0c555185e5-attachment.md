@@ -1,0 +1,49 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e9]:
+        - paragraph [ref=e10]:
+          - text: Signup with us in
+          - text: five simple steps
+        - generic [ref=e11]:
+          - paragraph [ref=e13]: "1"
+          - paragraph [ref=e14]: Personal details
+        - generic [ref=e15]:
+          - paragraph [ref=e17]: "2"
+          - paragraph [ref=e18]: Professional details
+        - generic [ref=e19]:
+          - paragraph [ref=e21]: "3"
+          - paragraph [ref=e22]: Speciality & Diagnose
+        - generic [ref=e23]:
+          - paragraph [ref=e25]: "4"
+          - paragraph [ref=e26]: Upload documents
+        - generic [ref=e27]:
+          - paragraph [ref=e29]: "5"
+          - paragraph [ref=e30]: Subscription plan
+      - paragraph [ref=e32]: © 2025 midoc, Inc.
+    - generic [ref=e33]:
+      - button [ref=e35] [cursor=pointer]:
+        - img [ref=e36] [cursor=pointer]
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - paragraph [ref=e42]:
+            - text: Select your
+            - text: subscription plan
+          - generic:
+            - radiogroup
+          - generic [ref=e43]:
+            - img [ref=e45]
+            - paragraph [ref=e46]: Your information is safe with us.
+        - button "Continue" [ref=e48] [cursor=pointer]
+  - generic [ref=e49]:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+```
